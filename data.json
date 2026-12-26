@@ -1,16 +1,15 @@
 {
   "meta": {
     "title": "Dashboard Monitoring Harian Follow Up Status Isolir — All Stasiun",
-    "update_date": "2026-12-26",
-    "source_file": "DASHBOARD MONITORING HARIAN FOLLOW UP STATUS ISOLIR ALL STASIUN.xlsx",
+    "update_date": "2026-12-27",
     "total_records": 305
   },
   "kpi": {
     "total_follow_up": 305,
-    "total_isolir": 258,
-    "ready_to_dismantle": 46,
+    "total_isolir": 260,
+    "ready_to_dismantle": 44,
     "total_tidak_lanjut": 9,
-    "update_date": "2026-12-26"
+    "update_date": "2026-12-27"
   },
   "station_summary": [
     {
@@ -18,8 +17,8 @@
       "lanjut": 0,
       "tidak_lanjut": 4,
       "no_respon": 43,
-      "total_isolir": 43,
-      "dismantle_rtd": 20,
+      "total_isolir": 44,
+      "dismantle_rtd": 19,
       "aktif": 0,
       "total_follow_up": 63
     },
@@ -58,8 +57,8 @@
       "lanjut": 6,
       "tidak_lanjut": 3,
       "no_respon": 47,
-      "total_isolir": 56,
-      "dismantle_rtd": 14,
+      "total_isolir": 57,
+      "dismantle_rtd": 13,
       "aktif": 0,
       "total_follow_up": 70
     },
@@ -84,17 +83,6 @@
       "total_follow_up": 39
     }
   ],
-  "rtd_summary": {
-    "total_rows": 2143,
-    "by_station": {
-      "BUTUH": 520,
-      "SRAGI": 441,
-      "PEKALONGAN": 386,
-      "BALAPULANG": 354,
-      "SLAWI": 309,
-      "MARGASARI": 133
-    }
-  },
   "records": [
     {
       "stasiun": "St. Slawi",
@@ -107,7 +95,7 @@
       "jatuh_tempo": "2026-11-24",
       "status_follow_up": "Tidak Lanjut",
       "keterangan": "Need Visit",
-      "telat_hari": 32
+      "telat_hari": 33
     },
     {
       "stasiun": "St. Slawi",
@@ -120,7 +108,7 @@
       "jatuh_tempo": "2026-11-24",
       "status_follow_up": "Tidak Lanjut",
       "keterangan": "Need Visit",
-      "telat_hari": 32
+      "telat_hari": 33
     },
     {
       "stasiun": "St. Slawi",
@@ -133,7 +121,7 @@
       "jatuh_tempo": "2026-11-25",
       "status_follow_up": "Tidak Lanjut",
       "keterangan": "Need Visit",
-      "telat_hari": 31
+      "telat_hari": 32
     },
     {
       "stasiun": "St. Slawi",
@@ -146,7 +134,7 @@
       "jatuh_tempo": "2026-11-28",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 28
+      "telat_hari": 29
     },
     {
       "stasiun": "St. Slawi",
@@ -159,7 +147,7 @@
       "jatuh_tempo": "2026-11-29",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 27
+      "telat_hari": 28
     },
     {
       "stasiun": "St. Slawi",
@@ -172,7 +160,7 @@
       "jatuh_tempo": "2026-11-30",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 26
+      "telat_hari": 27
     },
     {
       "stasiun": "St. Slawi",
@@ -185,7 +173,7 @@
       "jatuh_tempo": "2026-11-30",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 26
+      "telat_hari": 27
     },
     {
       "stasiun": "St. Slawi",
@@ -198,7 +186,7 @@
       "jatuh_tempo": "2026-11-30",
       "status_follow_up": "Tidak Lanjut",
       "keterangan": "Berhenti berlangganan",
-      "telat_hari": 26
+      "telat_hari": 27
     },
     {
       "stasiun": "St. Slawi",
@@ -211,7 +199,7 @@
       "jatuh_tempo": "2026-12-02",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 24
+      "telat_hari": 25
     },
     {
       "stasiun": "St. Slawi",
@@ -224,7 +212,7 @@
       "jatuh_tempo": "2026-12-03",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 23
+      "telat_hari": 24
     },
     {
       "stasiun": "St. Slawi",
@@ -237,7 +225,7 @@
       "jatuh_tempo": "2026-12-03",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 23
+      "telat_hari": 24
     },
     {
       "stasiun": "St. Slawi",
@@ -250,7 +238,7 @@
       "jatuh_tempo": "2026-12-03",
       "status_follow_up": "No Respon",
       "keterangan": "No hp tidak aktif (ga ada WA nya)",
-      "telat_hari": 23
+      "telat_hari": 24
     },
     {
       "stasiun": "St. Slawi",
@@ -263,7 +251,7 @@
       "jatuh_tempo": "2026-12-04",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 22
+      "telat_hari": 23
     },
     {
       "stasiun": "St. Slawi",
@@ -276,7 +264,7 @@
       "jatuh_tempo": "2026-12-04",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 22
+      "telat_hari": 23
     },
     {
       "stasiun": "St. Slawi",
@@ -289,7 +277,7 @@
       "jatuh_tempo": "2026-12-04",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 22
+      "telat_hari": 23
     },
     {
       "stasiun": "St. Slawi",
@@ -302,7 +290,7 @@
       "jatuh_tempo": "2026-12-05",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 21
+      "telat_hari": 22
     },
     {
       "stasiun": "St. Slawi",
@@ -315,7 +303,7 @@
       "jatuh_tempo": "2026-12-05",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 21
+      "telat_hari": 22
     },
     {
       "stasiun": "St. Slawi",
@@ -328,7 +316,7 @@
       "jatuh_tempo": "2026-12-07",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 19
+      "telat_hari": 20
     },
     {
       "stasiun": "St. Slawi",
@@ -341,7 +329,7 @@
       "jatuh_tempo": "2026-12-07",
       "status_follow_up": "No Respon",
       "keterangan": "No hp tidak aktif (ga ada WA nya)",
-      "telat_hari": 19
+      "telat_hari": 20
     },
     {
       "stasiun": "St. Slawi",
@@ -349,12 +337,12 @@
       "id_pelanggan": "IZ913",
       "nama_pelanggan": "Muhammad asyari",
       "kontak": "6285800268080",
-      "status": "Dismantle",
+      "status": "Isolir",
       "petugas": "Ripa",
       "jatuh_tempo": "2026-12-08",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 18
+      "telat_hari": 19
     },
     {
       "stasiun": "St. Slawi",
@@ -367,7 +355,7 @@
       "jatuh_tempo": "2026-12-10",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 16
+      "telat_hari": 17
     },
     {
       "stasiun": "St. Slawi",
@@ -380,7 +368,7 @@
       "jatuh_tempo": "2026-12-11",
       "status_follow_up": "No Respon",
       "keterangan": "No hp tidak aktif (ga ada WA nya)",
-      "telat_hari": 15
+      "telat_hari": 16
     },
     {
       "stasiun": "St. Slawi",
@@ -393,7 +381,7 @@
       "jatuh_tempo": "2026-12-12",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 14
+      "telat_hari": 15
     },
     {
       "stasiun": "St. Slawi",
@@ -406,7 +394,7 @@
       "jatuh_tempo": "2026-12-12",
       "status_follow_up": "No Respon",
       "keterangan": "No hp tidak aktif (ga ada WA nya)",
-      "telat_hari": 14
+      "telat_hari": 15
     },
     {
       "stasiun": "St. Slawi",
@@ -419,7 +407,7 @@
       "jatuh_tempo": "2026-12-14",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 12
+      "telat_hari": 13
     },
     {
       "stasiun": "St. Slawi",
@@ -432,7 +420,7 @@
       "jatuh_tempo": "2026-12-15",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 11
+      "telat_hari": 12
     },
     {
       "stasiun": "St. Slawi",
@@ -445,7 +433,7 @@
       "jatuh_tempo": "2026-12-15",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 11
+      "telat_hari": 12
     },
     {
       "stasiun": "St. Slawi",
@@ -458,7 +446,7 @@
       "jatuh_tempo": "2026-12-15",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 11
+      "telat_hari": 12
     },
     {
       "stasiun": "St. Slawi",
@@ -471,7 +459,7 @@
       "jatuh_tempo": "2026-12-16",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 10
+      "telat_hari": 11
     },
     {
       "stasiun": "St. Slawi",
@@ -484,7 +472,7 @@
       "jatuh_tempo": "2026-12-16",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 10
+      "telat_hari": 11
     },
     {
       "stasiun": "St. Slawi",
@@ -497,7 +485,7 @@
       "jatuh_tempo": "2026-12-18",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 8
+      "telat_hari": 9
     },
     {
       "stasiun": "St. Slawi",
@@ -510,7 +498,7 @@
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 6
+      "telat_hari": 7
     },
     {
       "stasiun": "St. Slawi",
@@ -523,7 +511,7 @@
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 6
+      "telat_hari": 7
     },
     {
       "stasiun": "St. Slawi",
@@ -536,7 +524,7 @@
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 6
+      "telat_hari": 7
     },
     {
       "stasiun": "St. Slawi",
@@ -549,7 +537,7 @@
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 5
+      "telat_hari": 6
     },
     {
       "stasiun": "St. Slawi",
@@ -562,7 +550,7 @@
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 5
+      "telat_hari": 6
     },
     {
       "stasiun": "St. Slawi",
@@ -575,7 +563,7 @@
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 5
+      "telat_hari": 6
     },
     {
       "stasiun": "St. Slawi",
@@ -588,7 +576,7 @@
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 5
+      "telat_hari": 6
     },
     {
       "stasiun": "St. Slawi",
@@ -601,7 +589,7 @@
       "jatuh_tempo": "2026-12-22",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 4
+      "telat_hari": 5
     },
     {
       "stasiun": "St. Slawi",
@@ -614,7 +602,7 @@
       "jatuh_tempo": "2026-12-22",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 4
+      "telat_hari": 5
     },
     {
       "stasiun": "St. Slawi",
@@ -627,7 +615,7 @@
       "jatuh_tempo": "2026-12-22",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 4
+      "telat_hari": 5
     },
     {
       "stasiun": "St. Slawi",
@@ -640,7 +628,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Slawi",
@@ -653,7 +641,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Slawi",
@@ -666,7 +654,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Slawi",
@@ -679,7 +667,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Slawi",
@@ -692,7 +680,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Slawi",
@@ -705,7 +693,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Slawi",
@@ -718,7 +706,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Slawi",
@@ -731,7 +719,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Slawi",
@@ -744,7 +732,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Slawi",
@@ -757,7 +745,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Slawi",
@@ -770,7 +758,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Slawi",
@@ -783,7 +771,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Slawi",
@@ -796,7 +784,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Slawi",
@@ -809,7 +797,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Slawi",
@@ -822,7 +810,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Slawi",
@@ -835,7 +823,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Slawi",
@@ -848,7 +836,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Slawi",
@@ -861,7 +849,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Slawi",
@@ -874,7 +862,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Slawi",
@@ -887,7 +875,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Slawi",
@@ -900,7 +888,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Slawi",
@@ -913,7 +901,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -926,7 +914,7 @@
       "jatuh_tempo": "2026-03-04",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 297
+      "telat_hari": 298
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -939,7 +927,7 @@
       "jatuh_tempo": "2026-11-26",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 30
+      "telat_hari": 31
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -952,7 +940,7 @@
       "jatuh_tempo": "2026-11-27",
       "status_follow_up": "Tidak Lanjut",
       "keterangan": "Berhenti berlangganan",
-      "telat_hari": 29
+      "telat_hari": 30
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -965,7 +953,7 @@
       "jatuh_tempo": "2026-11-28",
       "status_follow_up": "Dismantle",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 28
+      "telat_hari": 29
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -978,7 +966,7 @@
       "jatuh_tempo": "2026-11-28",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 28
+      "telat_hari": 29
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -991,7 +979,7 @@
       "jatuh_tempo": "2026-12-01",
       "status_follow_up": "Dismantle",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 25
+      "telat_hari": 26
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1004,7 +992,7 @@
       "jatuh_tempo": "2026-12-03",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 23
+      "telat_hari": 24
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1017,7 +1005,7 @@
       "jatuh_tempo": "2026-12-04",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 22
+      "telat_hari": 23
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1030,7 +1018,7 @@
       "jatuh_tempo": "2026-12-05",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 21
+      "telat_hari": 22
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1043,7 +1031,7 @@
       "jatuh_tempo": "2026-12-06",
       "status_follow_up": "Dismantle",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 20
+      "telat_hari": 21
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1056,7 +1044,7 @@
       "jatuh_tempo": "2026-12-07",
       "status_follow_up": "Dismantle",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 19
+      "telat_hari": 20
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1069,7 +1057,7 @@
       "jatuh_tempo": "2026-12-08",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 18
+      "telat_hari": 19
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1082,7 +1070,7 @@
       "jatuh_tempo": "2026-12-14",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 12
+      "telat_hari": 13
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1095,7 +1083,7 @@
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 9
+      "telat_hari": 10
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1108,7 +1096,7 @@
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 9
+      "telat_hari": 10
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1121,7 +1109,7 @@
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 9
+      "telat_hari": 10
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1134,7 +1122,7 @@
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 6
+      "telat_hari": 7
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1147,7 +1135,7 @@
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 2 No Respon, Need Visit",
-      "telat_hari": 5
+      "telat_hari": 6
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1160,7 +1148,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1173,7 +1161,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1186,7 +1174,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1199,7 +1187,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1212,7 +1200,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1225,7 +1213,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1238,7 +1226,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1251,7 +1239,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1264,7 +1252,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1277,7 +1265,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1290,7 +1278,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -1303,7 +1291,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1316,7 +1304,7 @@
       "jatuh_tempo": "2026-12-06",
       "status_follow_up": "Dismantle",
       "keterangan": "Need Visit Tim Lapangan",
-      "telat_hari": 20
+      "telat_hari": 21
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1329,7 +1317,7 @@
       "jatuh_tempo": "2026-12-11",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
-      "telat_hari": 15
+      "telat_hari": 16
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1342,7 +1330,7 @@
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
-      "telat_hari": 9
+      "telat_hari": 10
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1355,7 +1343,7 @@
       "jatuh_tempo": "2026-12-18",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
-      "telat_hari": 8
+      "telat_hari": 9
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1368,7 +1356,7 @@
       "jatuh_tempo": "2026-12-19",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
-      "telat_hari": 7
+      "telat_hari": 8
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1381,7 +1369,7 @@
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
-      "telat_hari": 6
+      "telat_hari": 7
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1394,7 +1382,7 @@
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
-      "telat_hari": 5
+      "telat_hari": 6
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1407,7 +1395,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1420,7 +1408,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1433,7 +1421,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1446,7 +1434,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1459,7 +1447,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1472,7 +1460,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1485,7 +1473,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1498,7 +1486,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1511,7 +1499,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Sragi",
@@ -2252,7 +2240,7 @@
       "jatuh_tempo": "2025-12-30",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 361
+      "telat_hari": 362
     },
     {
       "stasiun": "St. Balapulang",
@@ -2260,12 +2248,12 @@
       "id_pelanggan": "GD774",
       "nama_pelanggan": "Nurul ilma",
       "kontak": "6287837648035",
-      "status": "Dismantle",
+      "status": "Isolir",
       "petugas": "Ripa",
       "jatuh_tempo": "2026-11-25",
       "status_follow_up": "Lanjut",
-      "keterangan": "Menunggu payment pas udah ada uang",
-      "telat_hari": 31
+      "keterangan": "Waiting Payment",
+      "telat_hari": 32
     },
     {
       "stasiun": "St. Balapulang",
@@ -2278,7 +2266,7 @@
       "jatuh_tempo": "2026-11-27",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 29
+      "telat_hari": 30
     },
     {
       "stasiun": "St. Balapulang",
@@ -2291,7 +2279,7 @@
       "jatuh_tempo": "2026-11-27",
       "status_follow_up": "Lanjut",
       "keterangan": "menunggu payment",
-      "telat_hari": 29
+      "telat_hari": 30
     },
     {
       "stasiun": "St. Balapulang",
@@ -2304,7 +2292,7 @@
       "jatuh_tempo": "2026-11-27",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 29
+      "telat_hari": 30
     },
     {
       "stasiun": "St. Balapulang",
@@ -2317,7 +2305,7 @@
       "jatuh_tempo": "2026-12-02",
       "status_follow_up": "Lanjut",
       "keterangan": "menunggu payment",
-      "telat_hari": 24
+      "telat_hari": 25
     },
     {
       "stasiun": "St. Balapulang",
@@ -2330,7 +2318,7 @@
       "jatuh_tempo": "2026-12-03",
       "status_follow_up": "Lanjut",
       "keterangan": "menunggu payment",
-      "telat_hari": 23
+      "telat_hari": 24
     },
     {
       "stasiun": "St. Balapulang",
@@ -2343,7 +2331,7 @@
       "jatuh_tempo": "2026-12-04",
       "status_follow_up": "Lanjut",
       "keterangan": "Payment Bulan Depan",
-      "telat_hari": 22
+      "telat_hari": 23
     },
     {
       "stasiun": "St. Balapulang",
@@ -2356,7 +2344,7 @@
       "jatuh_tempo": "2026-12-04",
       "status_follow_up": "Tidak Lanjut",
       "keterangan": "",
-      "telat_hari": 22
+      "telat_hari": 23
     },
     {
       "stasiun": "St. Balapulang",
@@ -2369,7 +2357,7 @@
       "jatuh_tempo": "2026-12-04",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 22
+      "telat_hari": 23
     },
     {
       "stasiun": "St. Balapulang",
@@ -2382,7 +2370,7 @@
       "jatuh_tempo": "2026-12-04",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 22
+      "telat_hari": 23
     },
     {
       "stasiun": "St. Balapulang",
@@ -2395,7 +2383,7 @@
       "jatuh_tempo": "2026-12-05",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 21
+      "telat_hari": 22
     },
     {
       "stasiun": "St. Balapulang",
@@ -2408,7 +2396,7 @@
       "jatuh_tempo": "2026-12-06",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 20
+      "telat_hari": 21
     },
     {
       "stasiun": "St. Balapulang",
@@ -2421,7 +2409,7 @@
       "jatuh_tempo": "2026-12-06",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 20
+      "telat_hari": 21
     },
     {
       "stasiun": "St. Balapulang",
@@ -2434,7 +2422,7 @@
       "jatuh_tempo": "2026-12-06",
       "status_follow_up": "Lanjut",
       "keterangan": "Payment Bulan Depan",
-      "telat_hari": 20
+      "telat_hari": 21
     },
     {
       "stasiun": "St. Balapulang",
@@ -2447,7 +2435,7 @@
       "jatuh_tempo": "2026-12-06",
       "status_follow_up": "Tidak Lanjut",
       "keterangan": "Pelanggan pindah ke luar kota",
-      "telat_hari": 20
+      "telat_hari": 21
     },
     {
       "stasiun": "St. Balapulang",
@@ -2460,7 +2448,7 @@
       "jatuh_tempo": "2026-12-07",
       "status_follow_up": "Tidak Lanjut",
       "keterangan": "Beralih ke my republik, alatnya masih di rumahnya",
-      "telat_hari": 19
+      "telat_hari": 20
     },
     {
       "stasiun": "St. Balapulang",
@@ -2473,7 +2461,7 @@
       "jatuh_tempo": "2026-12-08",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 18
+      "telat_hari": 19
     },
     {
       "stasiun": "St. Balapulang",
@@ -2486,7 +2474,7 @@
       "jatuh_tempo": "2026-12-08",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 18
+      "telat_hari": 19
     },
     {
       "stasiun": "St. Balapulang",
@@ -2499,7 +2487,7 @@
       "jatuh_tempo": "2026-12-09",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 17
+      "telat_hari": 18
     },
     {
       "stasiun": "St. Balapulang",
@@ -2512,7 +2500,7 @@
       "jatuh_tempo": "2026-12-09",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 17
+      "telat_hari": 18
     },
     {
       "stasiun": "St. Balapulang",
@@ -2525,7 +2513,7 @@
       "jatuh_tempo": "2026-12-11",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 15
+      "telat_hari": 16
     },
     {
       "stasiun": "St. Balapulang",
@@ -2538,7 +2526,7 @@
       "jatuh_tempo": "2026-12-11",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 15
+      "telat_hari": 16
     },
     {
       "stasiun": "St. Balapulang",
@@ -2551,7 +2539,7 @@
       "jatuh_tempo": "2026-12-11",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 15
+      "telat_hari": 16
     },
     {
       "stasiun": "St. Balapulang",
@@ -2564,7 +2552,7 @@
       "jatuh_tempo": "2026-12-12",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 14
+      "telat_hari": 15
     },
     {
       "stasiun": "St. Balapulang",
@@ -2577,7 +2565,7 @@
       "jatuh_tempo": "2026-12-12",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 14
+      "telat_hari": 15
     },
     {
       "stasiun": "St. Balapulang",
@@ -2590,7 +2578,7 @@
       "jatuh_tempo": "2026-12-12",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 14
+      "telat_hari": 15
     },
     {
       "stasiun": "St. Balapulang",
@@ -2603,7 +2591,7 @@
       "jatuh_tempo": "2026-12-14",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 12
+      "telat_hari": 13
     },
     {
       "stasiun": "St. Balapulang",
@@ -2616,7 +2604,7 @@
       "jatuh_tempo": "2026-12-15",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 11
+      "telat_hari": 12
     },
     {
       "stasiun": "St. Balapulang",
@@ -2629,7 +2617,7 @@
       "jatuh_tempo": "2026-12-16",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 10
+      "telat_hari": 11
     },
     {
       "stasiun": "St. Balapulang",
@@ -2642,7 +2630,7 @@
       "jatuh_tempo": "2026-12-16",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 10
+      "telat_hari": 11
     },
     {
       "stasiun": "St. Balapulang",
@@ -2655,7 +2643,7 @@
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 9
+      "telat_hari": 10
     },
     {
       "stasiun": "St. Balapulang",
@@ -2668,7 +2656,7 @@
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 9
+      "telat_hari": 10
     },
     {
       "stasiun": "St. Balapulang",
@@ -2681,7 +2669,7 @@
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 9
+      "telat_hari": 10
     },
     {
       "stasiun": "St. Balapulang",
@@ -2694,7 +2682,7 @@
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 9
+      "telat_hari": 10
     },
     {
       "stasiun": "St. Balapulang",
@@ -2707,7 +2695,7 @@
       "jatuh_tempo": "2026-12-19",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 7
+      "telat_hari": 8
     },
     {
       "stasiun": "St. Balapulang",
@@ -2720,7 +2708,7 @@
       "jatuh_tempo": "2026-12-19",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 7
+      "telat_hari": 8
     },
     {
       "stasiun": "St. Balapulang",
@@ -2733,7 +2721,7 @@
       "jatuh_tempo": "2026-12-19",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 7
+      "telat_hari": 8
     },
     {
       "stasiun": "St. Balapulang",
@@ -2746,7 +2734,7 @@
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 6
+      "telat_hari": 7
     },
     {
       "stasiun": "St. Balapulang",
@@ -2759,7 +2747,7 @@
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 6
+      "telat_hari": 7
     },
     {
       "stasiun": "St. Balapulang",
@@ -2772,7 +2760,7 @@
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 6
+      "telat_hari": 7
     },
     {
       "stasiun": "St. Balapulang",
@@ -2785,7 +2773,7 @@
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 6
+      "telat_hari": 7
     },
     {
       "stasiun": "St. Balapulang",
@@ -2798,7 +2786,7 @@
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 5
+      "telat_hari": 6
     },
     {
       "stasiun": "St. Balapulang",
@@ -2811,7 +2799,7 @@
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 5
+      "telat_hari": 6
     },
     {
       "stasiun": "St. Balapulang",
@@ -2824,7 +2812,7 @@
       "jatuh_tempo": "2026-12-22",
       "status_follow_up": "No Respon",
       "keterangan": "Remind 1",
-      "telat_hari": 4
+      "telat_hari": 5
     },
     {
       "stasiun": "St. Balapulang",
@@ -2837,7 +2825,7 @@
       "jatuh_tempo": "2026-12-22",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 4
+      "telat_hari": 5
     },
     {
       "stasiun": "St. Balapulang",
@@ -2850,7 +2838,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Balapulang",
@@ -2863,7 +2851,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Balapulang",
@@ -2876,7 +2864,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Balapulang",
@@ -2889,7 +2877,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Balapulang",
@@ -2902,7 +2890,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Balapulang",
@@ -2915,7 +2903,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "Remind 1",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Balapulang",
@@ -2928,7 +2916,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Balapulang",
@@ -2941,7 +2929,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Balapulang",
@@ -2954,7 +2942,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Balapulang",
@@ -2967,7 +2955,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Balapulang",
@@ -2980,7 +2968,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Balapulang",
@@ -2993,7 +2981,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Balapulang",
@@ -3006,7 +2994,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Balapulang",
@@ -3019,7 +3007,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Balapulang",
@@ -3032,7 +3020,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Balapulang",
@@ -3045,7 +3033,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Balapulang",
@@ -3058,7 +3046,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Balapulang",
@@ -3071,7 +3059,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Balapulang",
@@ -3084,7 +3072,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Balapulang",
@@ -3097,7 +3085,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Balapulang",
@@ -3110,7 +3098,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Balapulang",
@@ -3123,7 +3111,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Balapulang",
@@ -3136,7 +3124,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Balapulang",
@@ -3149,7 +3137,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Margasari",
@@ -3162,7 +3150,7 @@
       "jatuh_tempo": "2026-11-27",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 29
+      "telat_hari": 30
     },
     {
       "stasiun": "St. Margasari",
@@ -3175,7 +3163,7 @@
       "jatuh_tempo": "2026-11-28",
       "status_follow_up": "Tidak Lanjut",
       "keterangan": "Need Visit",
-      "telat_hari": 28
+      "telat_hari": 29
     },
     {
       "stasiun": "St. Margasari",
@@ -3188,7 +3176,7 @@
       "jatuh_tempo": "2026-11-29",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 27
+      "telat_hari": 28
     },
     {
       "stasiun": "St. Margasari",
@@ -3201,7 +3189,7 @@
       "jatuh_tempo": "2026-12-04",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 22
+      "telat_hari": 23
     },
     {
       "stasiun": "St. Margasari",
@@ -3214,7 +3202,7 @@
       "jatuh_tempo": "2026-12-06",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 20
+      "telat_hari": 21
     },
     {
       "stasiun": "St. Margasari",
@@ -3227,7 +3215,7 @@
       "jatuh_tempo": "2026-12-07",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 19
+      "telat_hari": 20
     },
     {
       "stasiun": "St. Margasari",
@@ -3240,7 +3228,7 @@
       "jatuh_tempo": "2026-12-14",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 12
+      "telat_hari": 13
     },
     {
       "stasiun": "St. Margasari",
@@ -3253,7 +3241,7 @@
       "jatuh_tempo": "2026-12-15",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 11
+      "telat_hari": 12
     },
     {
       "stasiun": "St. Margasari",
@@ -3266,7 +3254,7 @@
       "jatuh_tempo": "2026-12-16",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 10
+      "telat_hari": 11
     },
     {
       "stasiun": "St. Margasari",
@@ -3279,7 +3267,7 @@
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 9
+      "telat_hari": 10
     },
     {
       "stasiun": "St. Margasari",
@@ -3292,7 +3280,7 @@
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 9
+      "telat_hari": 10
     },
     {
       "stasiun": "St. Margasari",
@@ -3305,7 +3293,7 @@
       "jatuh_tempo": "2026-12-19",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 7
+      "telat_hari": 8
     },
     {
       "stasiun": "St. Margasari",
@@ -3318,7 +3306,7 @@
       "jatuh_tempo": "2026-12-19",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 7
+      "telat_hari": 8
     },
     {
       "stasiun": "St. Margasari",
@@ -3331,7 +3319,7 @@
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 6
+      "telat_hari": 7
     },
     {
       "stasiun": "St. Margasari",
@@ -3344,7 +3332,7 @@
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 6
+      "telat_hari": 7
     },
     {
       "stasiun": "St. Margasari",
@@ -3357,7 +3345,7 @@
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 5
+      "telat_hari": 6
     },
     {
       "stasiun": "St. Margasari",
@@ -3370,7 +3358,7 @@
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 5
+      "telat_hari": 6
     },
     {
       "stasiun": "St. Margasari",
@@ -3383,7 +3371,7 @@
       "jatuh_tempo": "2026-12-22",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 4
+      "telat_hari": 5
     },
     {
       "stasiun": "St. Margasari",
@@ -3396,7 +3384,7 @@
       "jatuh_tempo": "2026-12-22",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 4
+      "telat_hari": 5
     },
     {
       "stasiun": "St. Margasari",
@@ -3409,7 +3397,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Margasari",
@@ -3422,7 +3410,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Margasari",
@@ -3435,7 +3423,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Margasari",
@@ -3448,7 +3436,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Margasari",
@@ -3461,7 +3449,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Margasari",
@@ -3474,7 +3462,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Margasari",
@@ -3487,7 +3475,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Margasari",
@@ -3500,7 +3488,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Margasari",
@@ -3513,7 +3501,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Margasari",
@@ -3526,7 +3514,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Margasari",
@@ -3539,7 +3527,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Margasari",
@@ -3552,7 +3540,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Butuh",
@@ -3565,7 +3553,7 @@
       "jatuh_tempo": "2026-11-25",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 8  No Respon, Need Visit",
-      "telat_hari": 31
+      "telat_hari": 32
     },
     {
       "stasiun": "St. Butuh",
@@ -3578,7 +3566,7 @@
       "jatuh_tempo": "2026-11-28",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 8  No Respon, Need Visit",
-      "telat_hari": 28
+      "telat_hari": 29
     },
     {
       "stasiun": "St. Butuh",
@@ -3591,7 +3579,7 @@
       "jatuh_tempo": "2026-11-29",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 8  No Respon, Need Visit",
-      "telat_hari": 27
+      "telat_hari": 28
     },
     {
       "stasiun": "St. Butuh",
@@ -3604,7 +3592,7 @@
       "jatuh_tempo": "2026-12-01",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 8  No Respon, Need Visit",
-      "telat_hari": 25
+      "telat_hari": 26
     },
     {
       "stasiun": "St. Butuh",
@@ -3617,7 +3605,7 @@
       "jatuh_tempo": "2026-12-03",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 8  No Respon, Need Visit",
-      "telat_hari": 23
+      "telat_hari": 24
     },
     {
       "stasiun": "St. Butuh",
@@ -3630,7 +3618,7 @@
       "jatuh_tempo": "2026-12-04",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 8 No Respon, Need Visit",
-      "telat_hari": 22
+      "telat_hari": 23
     },
     {
       "stasiun": "St. Butuh",
@@ -3643,7 +3631,7 @@
       "jatuh_tempo": "2026-12-05",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 3 No Respon, Need Visit",
-      "telat_hari": 21
+      "telat_hari": 22
     },
     {
       "stasiun": "St. Butuh",
@@ -3656,7 +3644,7 @@
       "jatuh_tempo": "2026-12-09",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 3 No Respon, Need Visit",
-      "telat_hari": 17
+      "telat_hari": 18
     },
     {
       "stasiun": "St. Butuh",
@@ -3669,7 +3657,7 @@
       "jatuh_tempo": "2026-12-09",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 3 No Respon, Need Visit",
-      "telat_hari": 17
+      "telat_hari": 18
     },
     {
       "stasiun": "St. Butuh",
@@ -3682,7 +3670,7 @@
       "jatuh_tempo": "2026-12-10",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 3 No Respon, Need Visit",
-      "telat_hari": 16
+      "telat_hari": 17
     },
     {
       "stasiun": "St. Butuh",
@@ -3695,7 +3683,7 @@
       "jatuh_tempo": "2026-12-11",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 3 No Respon, Need Visit",
-      "telat_hari": 15
+      "telat_hari": 16
     },
     {
       "stasiun": "St. Butuh",
@@ -3708,7 +3696,7 @@
       "jatuh_tempo": "2026-12-13",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 5 No Respon, Need Visit",
-      "telat_hari": 13
+      "telat_hari": 14
     },
     {
       "stasiun": "St. Butuh",
@@ -3721,7 +3709,7 @@
       "jatuh_tempo": "2026-12-13",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 3 No Respon, Need Visit",
-      "telat_hari": 13
+      "telat_hari": 14
     },
     {
       "stasiun": "St. Butuh",
@@ -3734,7 +3722,7 @@
       "jatuh_tempo": "2026-12-15",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 3 No Respon, Need Visit",
-      "telat_hari": 11
+      "telat_hari": 12
     },
     {
       "stasiun": "St. Butuh",
@@ -3747,7 +3735,7 @@
       "jatuh_tempo": "2026-12-15",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 3 No Respon, Need Visit",
-      "telat_hari": 11
+      "telat_hari": 12
     },
     {
       "stasiun": "St. Butuh",
@@ -3760,7 +3748,7 @@
       "jatuh_tempo": "2026-12-15",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 3 No Respon, Need Visit",
-      "telat_hari": 11
+      "telat_hari": 12
     },
     {
       "stasiun": "St. Butuh",
@@ -3773,7 +3761,7 @@
       "jatuh_tempo": "2026-12-15",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 3 No Respon, Need Visit",
-      "telat_hari": 11
+      "telat_hari": 12
     },
     {
       "stasiun": "St. Butuh",
@@ -3786,7 +3774,7 @@
       "jatuh_tempo": "2026-12-15",
       "status_follow_up": "No Respon",
       "keterangan": "Remind ke 3 No Respon, Need Visit",
-      "telat_hari": 11
+      "telat_hari": 12
     },
     {
       "stasiun": "St. Butuh",
@@ -3799,7 +3787,7 @@
       "jatuh_tempo": "2026-12-16",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 10
+      "telat_hari": 11
     },
     {
       "stasiun": "St. Butuh",
@@ -3812,7 +3800,7 @@
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 9
+      "telat_hari": 10
     },
     {
       "stasiun": "St. Butuh",
@@ -3825,7 +3813,7 @@
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 9
+      "telat_hari": 10
     },
     {
       "stasiun": "St. Butuh",
@@ -3838,7 +3826,7 @@
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 6
+      "telat_hari": 7
     },
     {
       "stasiun": "St. Butuh",
@@ -3851,7 +3839,7 @@
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 6
+      "telat_hari": 7
     },
     {
       "stasiun": "St. Butuh",
@@ -3864,7 +3852,7 @@
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 6
+      "telat_hari": 7
     },
     {
       "stasiun": "St. Butuh",
@@ -3877,7 +3865,7 @@
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 5
+      "telat_hari": 6
     },
     {
       "stasiun": "St. Butuh",
@@ -3890,7 +3878,7 @@
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 5
+      "telat_hari": 6
     },
     {
       "stasiun": "St. Butuh",
@@ -3903,7 +3891,7 @@
       "jatuh_tempo": "2026-12-22",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 4
+      "telat_hari": 5
     },
     {
       "stasiun": "St. Butuh",
@@ -3916,7 +3904,7 @@
       "jatuh_tempo": "2026-12-22",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 4
+      "telat_hari": 5
     },
     {
       "stasiun": "St. Butuh",
@@ -3929,7 +3917,7 @@
       "jatuh_tempo": "2026-12-22",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 4
+      "telat_hari": 5
     },
     {
       "stasiun": "St. Butuh",
@@ -3942,7 +3930,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Butuh",
@@ -3955,7 +3943,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Butuh",
@@ -3968,7 +3956,7 @@
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 3
+      "telat_hari": 4
     },
     {
       "stasiun": "St. Butuh",
@@ -3981,7 +3969,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Butuh",
@@ -3994,7 +3982,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Butuh",
@@ -4007,7 +3995,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Butuh",
@@ -4020,7 +4008,7 @@
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
       "keterangan": "",
-      "telat_hari": 2
+      "telat_hari": 3
     },
     {
       "stasiun": "St. Butuh",
@@ -4033,7 +4021,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Butuh",
@@ -4046,7 +4034,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     },
     {
       "stasiun": "St. Butuh",
@@ -4059,7 +4047,7 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
       "keterangan": "",
-      "telat_hari": 1
+      "telat_hari": 2
     }
   ]
 }
