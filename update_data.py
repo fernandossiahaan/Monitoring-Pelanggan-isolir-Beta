@@ -3,7 +3,7 @@ import os
 import urllib.request
 import pandas as pd
 
-SHEET_URL = https://docs.google.com/spreadsheets/d/e/2PACX-1vSK313ZybHmbSbgf954CAFMVBkWmcXXnVwgSqsRyfFDS-UCiGgZJa760g1eIl7hhw/pub?output=ods["SHEET_EXPORT_URL"]
+SHEET_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSK313ZybHmbSbgf954CAFMVBkWmcXXnVwgSqsRyfFDS-UCiGgZJa760g1eIl7hhw/pub?output=ods"["SHEET_EXPORT_URL"]
 TMP_FILE = "latest.xlsx"
 
 urllib.request.urlretrieve(SHEET_URL, TMP_FILE)
