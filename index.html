@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Monitoring Harian Follow Up Status Isolir — All Stasiun</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background-color: #f8fafc; }
+  </style>
+</head>
+<body class="text-slate-800 antialiased">
+
+  <!-- Header -->
+  <header class="bg-slate-900 text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div>
+        <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Dashboard Monitoring Follow Up Status Isolir</h1>
+        <p class="text-slate-300 text-sm mt-1">All Stasiun — Sync Otomatis dari <code class="bg-slate-800 px-1.5 py-0.5 rounded text-emerald-300">data.json</code></p>
+      </div>
+      <div class="flex items-center gap-3">
+        <span id="lastUpdateBadge" class="inline-flex items-center gap-1.5 bg-slate-800 text-slate-200 text-xs font-medium px-3 py-1.5 rounded-full border border-slate-700">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          Update: Memuat...
+        </span>
+        <button onclick="loadData()" class="bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold px-3 py-1.5 rounded-lg transition cursor-pointer">
+          Refresh Data
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+
+    <!-- KPI Cards -->
+    <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+        <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Total Data Follow Up</p>
+        <p id="kpiTotal" class="text-3xl font-bold text-slate-900 mt-2">-</p>
+        <p class="text-xs text-slate-400 mt-1">Seluruh stasiun operasional</p>
+      </div>
+      <div class="bg-white rounded-xl p-5 shadow-sm border border-amber-200">
+        <p class="text-xs font-semibold text-amber-600 uppercase tracking-wider">Total Isolir</p>
+        <p id="kpiIsolir" class="text-3xl font-bold text-amber-600 mt-2">-</p>
+        <p id="kpiIsolirPct" class="text-xs text-slate-400 mt-1">-</p>
+      </div>
+      <div class="bg-white rounded-xl p-5 shadow-sm border border-rose-200">
+        <p class="text-xs font-semibold text-rose-600 uppercase tracking-wider">Ready To Dismantle</p>
+        <p id="kpiRtd" class="text-3xl font-bold text-rose-600 mt-2">-</p>
+        <p id="kpiRtdPct" class="text-xs text-slate-400 mt-1">-</p>
+      </div>
+      <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+        <p class="text-xs font-semibold text-slate-600 uppercase tracking-wider">Total Tidak Lanjut</p>
+        <p id="kpiTidakLanjut" class="text-3xl font-bold text-slate-800 mt-2">-</p>
+        <p class="text-xs text-slate-400 mt-1">Perlu evaluasi / penarikan perangkat</p>
+      </div>
+    </section>
+
+    <!-- Charts -->
+    <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="lg:col-span-2 bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+        <h2 class="text-base font-bold text-slate-800 mb-4">Rekapitulasi Follow Up per Stasiun</h2>
+        <div class="relative h-72">
+          <canvas id="stationChart"></canvas>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+        <h2 class="text-base font-bold text-slate-800 mb-4">Distribusi Status Follow Up</h2>
+        <div class="relative h-72 flex items-center justify-center">
+          <canvas id="statusPieChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- Summary Table -->
+    <section class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between">
+        <h2 class="text-base font-bold text-slate-800">Ringkasan Pencapaian per Wilayah Operasional</h2>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="min-w-full divide-y divide-slate-200 text-sm">
+          <thead class="bg-slate-50 text-slate-600 font-semibold text-xs uppercase tracking-wider">
+            <tr>
+              <th class="px-4 py-3 text-left">Wilayah Operasional</th>
+              <th class="px-4 py-3 text-right">Lanjut</th>
+              <th class="px-4 py-3 text-right">Tidak Lanjut</th>
+              <th class="px-4 py-3 text-right">No Respon</th>
+              <th class="px-4 py-3 text-right">Total Isolir</th>
+              <th class="px-4 py-3 text-right">Dismantle / RTD</th>
+              <th class="px-4 py-3 text-right">Aktif</th>
+              <th class="px-4 py-3 text-right">Total Follow Up</th>
+            </tr>
+          </thead>
+          <tbody id="summaryTableBody" class="divide-y divide-slate-100"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Detail Records Table -->
+    <section class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-200 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+        <div>
+          <h2 class="text-base font-bold text-slate-800">Detail Data Follow Up Pelanggan</h2>
+          <p id="recordCountLabel" class="text-xs text-slate-500 mt-0.5">Menampilkan 0 data</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <input id="searchInput" type="text" placeholder="Cari ID, nama, petugas..."
+            class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <select id="filterStasiun" class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="">Semua Stasiun</option>
+          </select>
+          <select id="filterStatus" class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="">Semua Status</option>
+          </select>
+          <select id="filterFollowUp" class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="">Semua Follow Up</option>
+          </select>
+        </div>
+      </div>
+      <div class="overflow-x-auto max-h-[500px]">
+        <table class="min-w-full divide-y divide-slate-200 text-sm">
+          <thead class="bg-slate-50 text-slate-600 font-semibold text-xs uppercase tracking-wider sticky top-0 z-10">
+            <tr>
+              <th class="px-4 py-3 text-left">Stasiun</th>
+              <th class="px-4 py-3 text-left">ID Pelanggan</th>
+              <th class="px-4 py-3 text-left">Nama Pelanggan</th>
+              <th class="px-4 py-3 text-left">Kontak</th>
+              <th class="px-4 py-3 text-left">Status</th>
+              <th class="px-4 py-3 text-left">Follow Up</th>
+              <th class="px-4 py-3 text-left">Petugas</th>
+              <th class="px-4 py-3 text-left">Jatuh Tempo</th>
+              <th class="px-4 py-3 text-right">Telat (Hari)</th>
+              <th class="px-4 py-3 text-left">Keterangan</th>
+            </tr>
+          </thead>
+          <tbody id="detailTableBody" class="divide-y divide-slate-100"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center text-xs text-slate-400">
+    Dashboard Monitoring Harian Follow Up Status Isolir &bull; Hosted on GitHub Pages
+  </footer>
+
+  <script>
+    let allRecords = [];
+    let stationChartInstance = null;
+    let pieChartInstance = null;
+
+    function badgeClass(val) {
+      const s = (val || '').toLowerCase();
+      if (s === 'lanjut' || s === 'aktif') return 'bg-emerald-100 text-emerald-700';
+      if (s === 'tidak lanjut' || s === 'dismantle') return 'bg-rose-100 text-rose-700';
+      if (s === 'isolir') return 'bg-amber-100 text-amber-700';
+      return 'bg-slate-100 text-slate-700';
+    }
+
+    async function loadData() {
+      try {
+        // Cache-busting agar selalu mengambil versi terbaru dari GitHub Pages
+        const res = await fetch('./data.json?t=' + Date.now());
+        if (!res.ok) throw new Error('Gagal memuat data.json');
+        const data = await res.json();
+
+        document.getElementById('lastUpdateBadge').innerHTML =
+          `<span class="w-2 h-2 rounded-full bg-emerald-400"></span> Update: ${data.meta.update_date}`;
+
+        // KPI
+        const total = data.kpi.total_follow_up || 0;
+        const isolir = data.kpi.total_isolir || 0;
+        const rtd = data.kpi.ready_to_dismantle || 0;
+        const tl = data.kpi.total_tidak_lanjut || 0;
+
+        document.getElementById('kpiTotal').textContent = total.toLocaleString('id-ID');
+        document.getElementById('kpiIsolir').textContent = isolir.toLocaleString('id-ID');
+        document.getElementById('kpiIsolirPct').textContent = total ? `${((isolir/total)*100).toFixed(1)}% dari total follow up` : '-';
+        document.getElementById('kpiRtd').textContent = rtd.toLocaleString('id-ID');
+        document.getElementById('kpiRtdPct').textContent = total ? `${((rtd/total)*100).toFixed(1)}% dari total follow up` : '-';
+        document.getElementById('kpiTidakLanjut').textContent = tl.toLocaleString('id-ID');
+
+        // Summary Table
+        const summaryBody = document.getElementById('summaryTableBody');
+        summaryBody.innerHTML = '';
+        let sumLanjut = 0, sumTidakLanjut = 0, sumNoRespon = 0, sumIsolir = 0, sumDismantle = 0, sumAktif = 0, sumTotal = 0;
+
+        data.station_summary.forEach(row => {
+          sumLanjut += row.lanjut;
+          sumTidakLanjut += row.tidak_lanjut;
+          sumNoRespon += row.no_respon;
+          sumIsolir += row.total_isolir;
+          sumDismantle += row.dismantle_rtd;
+          sumAktif += row.aktif;
+          sumTotal += row.total_follow_up;
+
+          summaryBody.innerHTML += `
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-2.5 font-medium text-slate-800">${row.stasiun}</td>
+              <td class="px-4 py-2.5 text-right text-emerald-600 font-medium">${row.lanjut}</td>
+              <td class="px-4 py-2.5 text-right text-rose-600 font-medium">${row.tidak_lanjut}</td>
+              <td class="px-4 py-2.5 text-right text-slate-600">${row.no_respon}</td>
+              <td class="px-4 py-2.5 text-right text-amber-600 font-medium">${row.total_isolir}</td>
+              <td class="px-4 py-2.5 text-right text-rose-700">${row.dismantle_rtd}</td>
+              <td class="px-4 py-2.5 text-right text-emerald-700">${row.aktif}</td>
+              <td class="px-4 py-2.5 text-right font-bold text-slate-900">${row.total_follow_up}</td>
+            </tr>`;
+        });
+
+        summaryBody.innerHTML += `
+          <tr class="bg-slate-100 font-bold text-slate-900">
+            <td class="px-4 py-2.5">TOTAL KESELURUHAN</td>
+            <td class="px-4 py-2.5 text-right">${sumLanjut}</td>
+            <td class="px-4 py-2.5 text-right">${sumTidakLanjut}</td>
+            <td class="px-4 py-2.5 text-right">${sumNoRespon}</td>
+            <td class="px-4 py-2.5 text-right">${sumIsolir}</td>
+            <td class="px-4 py-2.5 text-right">${sumDismantle}</td>
+            <td class="px-4 py-2.5 text-right">${sumAktif}</td>
+            <td class="px-4 py-2.5 text-right">${sumTotal}</td>
+          </tr>`;
+
+        // Charts
+        renderCharts(data.station_summary);
+
+        // Detail Records & Filters
+        allRecords = data.records || [];
+        populateFilters(allRecords);
+        renderDetailTable();
+      } catch (err) {
+        console.error(err);
+        document.getElementById('lastUpdateBadge').textContent = 'Gagal memuat data.json';
+      }
+    }
+
+    function renderCharts(summary) {
+      const labels = summary.map(s => s.stasiun.replace('St. ', ''));
+      const isolirData = summary.map(s => s.total_isolir);
+      const rtdData = summary.map(s => s.dismantle_rtd);
+
+      if (stationChartInstance) stationChartInstance.destroy();
+      stationChartInstance = new Chart(document.getElementById('stationChart'), {
+        type: 'bar',
+        data: {
+          labels,
+          datasets: [
+            { label: 'Total Isolir', data: isolirData, backgroundColor: '#f59e0b', borderRadius: 4 },
+            { label: 'Dismantle / RTD', data: rtdData, backgroundColor: '#f43f5e', borderRadius: 4 }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { position: 'top' } },
+          scales: { y: { beginAtZero: true } }
+        }
+      });
+
+      const totalLanjut = summary.reduce((a, b) => a + b.lanjut, 0);
+      const totalTidakLanjut = summary.reduce((a, b) => a + b.tidak_lanjut, 0);
+      const totalNoRespon = summary.reduce((a, b) => a + b.no_respon, 0);
+      const totalOther = Math.max(0, summary.reduce((a, b) => a + b.total_follow_up, 0) - (totalLanjut + totalTidakLanjut + totalNoRespon));
+
+      if (pieChartInstance) pieChartInstance.destroy();
+      pieChartInstance = new Chart(document.getElementById('statusPieChart'), {
+        type: 'doughnut',
+        data: {
+          labels: ['No Respon', 'Dismantle / Lainnya', 'Lanjut', 'Tidak Lanjut'],
+          datasets: [{
+            data: [totalNoRespon, totalOther, totalLanjut, totalTidakLanjut],
+            backgroundColor: ['#94a3b8', '#fb7185', '#10b981', '#e11d48']
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { position: 'bottom' } }
+        }
+      });
+    }
+
+    function populateFilters(records) {
+      const setOptions = (id, values, label) => {
+        const el = document.getElementById(id);
+        el.innerHTML = `<option value="">${label}</option>`;
+        [...new Set(values.filter(Boolean))].sort().forEach(v => {
+          el.innerHTML += `<option value="${v}">${v}</option>`;
+        });
+      };
+      setOptions('filterStasiun', records.map(r => r.stasiun), 'Semua Stasiun');
+      setOptions('filterStatus', records.map(r => r.status), 'Semua Status');
+      setOptions('filterFollowUp', records.map(r => r.status_follow_up), 'Semua Follow Up');
+    }
+
+    function renderDetailTable() {
+      const q = document.getElementById('searchInput').value.toLowerCase();
+      const fSt = document.getElementById('filterStasiun').value;
+      const fStatus = document.getElementById('filterStatus').value;
+      const fFu = document.getElementById('filterFollowUp').value;
+
+      const filtered = allRecords.filter(r => {
+        if (fSt && r.stasiun !== fSt) return false;
+        if (fStatus && r.status !== fStatus) return false;
+        if (fFu && r.status_follow_up !== fFu) return false;
+        if (q) {
+          const hay = `${r.id_pelanggan} ${r.nama_pelanggan} ${r.petugas} ${r.keterangan} ${r.kontak}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById('recordCountLabel').textContent = `Menampilkan ${filtered.length} dari ${allRecords.length} data`;
+      const tbody = document.getElementById('detailTableBody');
+      tbody.innerHTML = filtered.map(r => `
+        <tr class="hover:bg-slate-50">
+          <td class="px-4 py-2 whitespace-nowrap font-medium text-slate-700">${r.stasiun}</td>
+          <td class="px-4 py-2 whitespace-nowrap font-mono text-xs text-slate-600">${r.id_pelanggan}</td>
+          <td class="px-4 py-2 whitespace-nowrap text-slate-800">${r.nama_pelanggan}</td>
+          <td class="px-4 py-2 whitespace-nowrap text-slate-600">
+            ${r.kontak ? `<a href="https://wa.me/${r.kontak}" target="_blank" class="text-indigo-600 hover:underline">${r.kontak}</a>` : '-'}
+          </td>
+          <td class="px-4 py-2 whitespace-nowrap">
+            <span class="px-2 py-0.5 rounded-full text-xs font-medium ${badgeClass(r.status)}">${r.status || '-'}</span>
+          </td>
+          <td class="px-4 py-2 whitespace-nowrap">
+            <span class="px-2 py-0.5 rounded-full text-xs font-medium ${badgeClass(r.status_follow_up)}">${r.status_follow_up || '-'}</span>
+          </td>
+          <td class="px-4 py-2 whitespace-nowrap text-slate-600">${r.petugas || '-'}</td>
+          <td class="px-4 py-2 whitespace-nowrap text-slate-500 text-xs">${r.jatuh_tempo || '-'}</td>
+          <td class="px-4 py-2 whitespace-nowrap text-right font-medium ${r.telat_hari > 30 ? 'text-rose-600' : 'text-slate-700'}">${r.telat_hari}</td>
+          <td class="px-4 py-2 text-slate-500 text-xs min-w-[180px]">${r.keterangan || '-'}</td>
+        </tr>
+      `).join('');
+    }
+
+    ['searchInput', 'filterStasiun', 'filterStatus', 'filterFollowUp'].forEach(id => {
+      document.getElementById(id).addEventListener('input', renderDetailTable);
+      document.getElementById(id).addEventListener('change', renderDetailTable);
+    });
+
+    loadData();
+  </script>
+</body>
+</html>
