@@ -6,7 +6,7 @@
   },
   "kpi": {
     "total_follow_up": 305,
-    "total_isolir": 259,
+    "total_isolir": 256,
     "ready_to_dismantle": 45,
     "total_tidak_lanjut": 9,
     "update_date": "2026-12-27"
@@ -17,9 +17,9 @@
       "lanjut": 0,
       "tidak_lanjut": 4,
       "no_respon": 43,
-      "total_isolir": 43,
+      "total_isolir": 40,
       "dismantle_rtd": 20,
-      "aktif": 0,
+      "aktif": 3,
       "total_follow_up": 63
     },
     {
@@ -532,7 +532,7 @@
       "id_pelanggan": "TQ666",
       "nama_pelanggan": "Wahyudi",
       "kontak": "6287815810613",
-      "status": "Isolir",
+      "status": "Aktif",
       "petugas": "Ripa",
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
@@ -627,7 +627,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 4
     },
     {
@@ -640,7 +640,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 4
     },
     {
@@ -653,7 +653,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 3
     },
     {
@@ -666,7 +666,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 3
     },
     {
@@ -679,7 +679,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 3
     },
     {
@@ -692,7 +692,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 3
     },
     {
@@ -705,7 +705,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -714,11 +714,11 @@
       "id_pelanggan": "TX310",
       "nama_pelanggan": "Rustinah",
       "kontak": "6289514465007",
-      "status": "Isolir",
+      "status": "Aktif",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -731,7 +731,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -744,7 +744,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -757,7 +757,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -770,7 +770,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -783,7 +783,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -796,7 +796,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -809,7 +809,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -822,7 +822,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -835,7 +835,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -844,11 +844,11 @@
       "id_pelanggan": "T1069",
       "nama_pelanggan": "Kanti Muji Hastuti",
       "kontak": "6282225532324",
-      "status": "Isolir",
+      "status": "Aktif",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -861,7 +861,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -874,7 +874,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -887,7 +887,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -900,7 +900,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -913,7 +913,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-03-04",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 298
     },
     {
@@ -926,7 +926,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-11-26",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 31
     },
     {
@@ -952,7 +952,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-11-28",
       "status_follow_up": "Dismantle",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 29
     },
     {
@@ -965,7 +965,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-11-28",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 29
     },
     {
@@ -978,7 +978,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-01",
       "status_follow_up": "Dismantle",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 26
     },
     {
@@ -991,7 +991,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-03",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 24
     },
     {
@@ -1004,7 +1004,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-04",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 23
     },
     {
@@ -1017,7 +1017,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-05",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 22
     },
     {
@@ -1030,7 +1030,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-06",
       "status_follow_up": "Dismantle",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 21
     },
     {
@@ -1043,7 +1043,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-07",
       "status_follow_up": "Dismantle",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 20
     },
     {
@@ -1056,7 +1056,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-08",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 19
     },
     {
@@ -1069,7 +1069,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-14",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 13
     },
     {
@@ -1082,7 +1082,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 10
     },
     {
@@ -1095,7 +1095,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 10
     },
     {
@@ -1108,7 +1108,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 10
     },
     {
@@ -1121,7 +1121,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 7
     },
     {
@@ -1134,7 +1134,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind ke 2 No Respon, Need Visit",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 6
     },
     {
@@ -1147,7 +1147,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 4
     },
     {
@@ -1160,7 +1160,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 4
     },
     {
@@ -1173,7 +1173,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 4
     },
     {
@@ -1186,7 +1186,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 3
     },
     {
@@ -1199,7 +1199,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
     {
@@ -1212,7 +1212,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
     {
@@ -1225,7 +1225,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
     {
@@ -1238,7 +1238,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
     {
@@ -1251,7 +1251,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
     {
@@ -1264,7 +1264,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
     {
@@ -1277,7 +1277,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
     {
@@ -1290,7 +1290,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
     {
@@ -1394,7 +1394,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 4
     },
     {
@@ -1407,7 +1407,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 3
     },
     {
@@ -1420,7 +1420,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 3
     },
     {
@@ -1433,7 +1433,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 3
     },
     {
@@ -1446,7 +1446,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 3
     },
     {
@@ -1459,7 +1459,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
     {
@@ -1472,7 +1472,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
     {
@@ -1485,7 +1485,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
     {
@@ -1498,7 +1498,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
     {
@@ -1511,7 +1511,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-09",
       "status_follow_up": "Dismantle",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 14
     },
     {
@@ -1524,7 +1524,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-09",
       "status_follow_up": "Dismantle",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 14
     },
     {
@@ -1537,7 +1537,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-09",
       "status_follow_up": "Dismantle",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 14
     },
     {
@@ -1550,7 +1550,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-13",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 10
     },
     {
@@ -1563,7 +1563,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-15",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 8
     },
     {
@@ -1576,7 +1576,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-16",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 7
     },
     {
@@ -1602,7 +1602,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-16",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 7
     },
     {
@@ -1615,7 +1615,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-16",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 7
     },
     {
@@ -1628,7 +1628,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-16",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 7
     },
     {
@@ -1641,7 +1641,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 6
     },
     {
@@ -1654,7 +1654,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 6
     },
     {
@@ -1667,7 +1667,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 6
     },
     {
@@ -1680,7 +1680,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-17",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 6
     },
     {
@@ -1693,7 +1693,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-18",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 5
     },
     {
@@ -1706,7 +1706,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-18",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 5
     },
     {
@@ -1732,7 +1732,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-19",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 4
     },
     {
@@ -1745,7 +1745,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-19",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 4
     },
     {
@@ -1758,7 +1758,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-19",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 4
     },
     {
@@ -1771,7 +1771,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-19",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 4
     },
     {
@@ -1784,7 +1784,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-19",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 4
     },
     {
@@ -1797,7 +1797,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-19",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 4
     },
     {
@@ -1810,7 +1810,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-19",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 4
     },
     {
@@ -1823,7 +1823,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-19",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 4
     },
     {
@@ -1849,7 +1849,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 3
     },
     {
@@ -1862,7 +1862,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 3
     },
     {
@@ -1875,7 +1875,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 3
     },
     {
@@ -1888,7 +1888,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 3
     },
     {
@@ -1901,7 +1901,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-20",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 3
     },
     {
@@ -1914,7 +1914,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -1927,7 +1927,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -1940,7 +1940,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-21",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -1953,7 +1953,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-22",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -1966,7 +1966,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-22",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -1979,7 +1979,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -1992,7 +1992,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2005,7 +2005,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2018,7 +2018,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2031,7 +2031,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2044,7 +2044,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2057,7 +2057,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-23",
       "status_follow_up": "No Respon",
-      "keterangan": "Remind 1",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2070,7 +2070,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2083,7 +2083,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2096,7 +2096,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2109,7 +2109,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-24",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2122,7 +2122,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2135,7 +2135,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2148,7 +2148,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2161,7 +2161,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2174,7 +2174,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2187,7 +2187,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2200,7 +2200,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2213,7 +2213,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -2226,7 +2226,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
