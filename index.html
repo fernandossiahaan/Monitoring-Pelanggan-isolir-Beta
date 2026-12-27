@@ -257,19 +257,35 @@
             </p>
           </div>
 
-          <!-- Status hasil follow up -->
-          <div>
-            <label for="modalStatusFollowUp" class="block text-xs font-bold text-slate-800 mb-1">
-              Status hasil follow up <span class="text-rose-600">*</span>
-            </label>
-            <select id="modalStatusFollowUp" required
-              class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
-              <option value="No Respon">No Respon</option>
-              <option value="Lanjut">Lanjut</option>
-              <option value="Tidak Lanjut">Tidak Lanjut</option>
-              <option value="Janji Bayar">Janji Bayar</option>
-              <option value="Dismantle / RTD">Dismantle / RTD</option>
-            </select>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <!-- Status Pelanggan (untuk update ke sheet wilayah) -->
+            <div>
+              <label for="modalStatusPelanggan" class="block text-xs font-bold text-slate-800 mb-1">
+                Perbarui Status Pelanggan <span class="text-rose-600">*</span>
+              </label>
+              <select id="modalStatusPelanggan" required
+                class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <option value="Isolir">Isolir</option>
+                <option value="Aktif">Aktif</option>
+                <option value="Ready To Dismantle">Ready To Dismantle</option>
+                <option value="Dismantle">Dismantle</option>
+              </select>
+            </div>
+
+            <!-- Status hasil follow up -->
+            <div>
+              <label for="modalStatusFollowUp" class="block text-xs font-bold text-slate-800 mb-1">
+                Status hasil follow up <span class="text-rose-600">*</span>
+              </label>
+              <select id="modalStatusFollowUp" required
+                class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <option value="No Respon">No Respon</option>
+                <option value="Lanjut">Lanjut</option>
+                <option value="Tidak Lanjut">Tidak Lanjut</option>
+                <option value="Janji Bayar">Janji Bayar</option>
+                <option value="Dismantle / RTD">Dismantle / RTD</option>
+              </select>
+            </div>
           </div>
 
           <!-- Remark hasil follow up -->
@@ -300,13 +316,13 @@
 
   <script>
     // Ganti dengan URL Web App hasil Deploy Google Apps Script Anda
-    const GAS_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbwOR4CllxSOYGEQCdwcRnzRthmc6wV84WiEaaDGWlvhNzlWD50TqdSNSl4RSyPjzXbK/exec';
+    const GAS_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbylhrhUahSmM-2wDcuU9F_ce9nSkMtXQ02YW_juXMAoBuGqHSIPR48VSRSBWhozyBrH/exec';
 
     let allRecords = [];
     let stationChartInstance = null;
     let pieChartInstance = null;
     let activeRecordId = null;
-    const STORAGE_KEY = 'idko_followup_local_updates_v1';
+    const STORAGE_KEY = 'idko_followup_local_updates_v2';
 
     function getLocalUpdates() {
       try {
@@ -325,7 +341,7 @@
     function badgeClass(val) {
       const s = (val || '').toLowerCase();
       if (s === 'lanjut' || s === 'aktif') return 'bg-emerald-100 text-emerald-700';
-      if (s === 'tidak lanjut' || s === 'dismantle' || s === 'dismantle / rtd') return 'bg-rose-100 text-rose-700';
+      if (s === 'tidak lanjut' || s === 'dismantle' || s === 'dismantle / rtd' || s === 'ready to dismantle') return 'bg-rose-100 text-rose-700';
       if (s === 'isolir') return 'bg-amber-100 text-amber-700';
       return 'bg-slate-100 text-slate-700';
     }
@@ -394,6 +410,25 @@ IDKO - STARLITE`;
       });
     }
 
+    function setSelectValue(selectId, value, fallback) {
+      const el = document.getElementById(selectId);
+      if (value) {
+        const exists = [...el.options].some(opt => opt.value.toLowerCase() === value.toLowerCase());
+        if (!exists) {
+          const opt = document.createElement('option');
+          opt.value = value;
+          opt.textContent = value;
+          el.appendChild(opt);
+        } else {
+          const match = [...el.options].find(opt => opt.value.toLowerCase() === value.toLowerCase());
+          value = match.value;
+        }
+        el.value = value;
+      } else {
+        el.value = fallback;
+      }
+    }
+
     function openFollowUpModal(idPelanggan) {
       const r = allRecords.find(item => String(item.id_pelanggan) === String(idPelanggan));
       if (!r) return;
@@ -419,20 +454,8 @@ IDKO - STARLITE`;
       document.getElementById('modalPetugas').textContent = r.petugas || '-';
       document.getElementById('modalFuBanner').textContent = `Follow up ke-${r.follow_up_ke || 1}`;
 
-      const selectEl = document.getElementById('modalStatusFollowUp');
-      if (r.status_follow_up) {
-        const exists = [...selectEl.options].some(opt => opt.value.toLowerCase() === r.status_follow_up.toLowerCase());
-        if (!exists) {
-          const opt = document.createElement('option');
-          opt.value = r.status_follow_up;
-          opt.textContent = r.status_follow_up;
-          selectEl.appendChild(opt);
-        }
-        selectEl.value = r.status_follow_up;
-      } else {
-        selectEl.value = 'No Respon';
-      }
-
+      setSelectValue('modalStatusPelanggan', r.status, 'Isolir');
+      setSelectValue('modalStatusFollowUp', r.status_follow_up, 'No Respon');
       document.getElementById('modalRemark').value = r.keterangan || '';
 
       const modal = document.getElementById('followUpModal');
@@ -454,10 +477,12 @@ IDKO - STARLITE`;
       const btnSubmit = e.target.querySelector('button[type="submit"]');
       const originalText = btnSubmit.textContent;
       btnSubmit.disabled = true;
-      btnSubmit.textContent = 'Mengirim...';
+      btnSubmit.textContent = 'Menyimpan ke Sheet...';
 
-      const statusBaru = document.getElementById('modalStatusFollowUp').value;
+      const statusPelangganBaru = document.getElementById('modalStatusPelanggan').value;
+      const statusFuBaru = document.getElementById('modalStatusFollowUp').value;
       const remarkBaru = document.getElementById('modalRemark').value.trim();
+
       const idx = allRecords.findIndex(item => String(item.id_pelanggan) === String(activeRecordId));
       const rec = idx !== -1 ? allRecords[idx] : {};
 
@@ -473,14 +498,14 @@ IDKO - STARLITE`;
           nama_pelanggan: rec.nama_pelanggan || '-',
           stasiun: rec.stasiun || '-',
           petugas: rec.petugas || '-',
-          status_follow_up: statusBaru,
+          status_pelanggan: statusPelangganBaru,
+          status_follow_up: statusFuBaru,
           remark: remarkBaru,
           foto_chat: fotoChat,
           foto_selfie: fotoSelfie,
           foto_rumah: fotoRumah
         };
 
-        // Kirim ke Google Apps Script (mode no-cors menghindari blokir CORS dari GitHub Pages)
         await fetch(GAS_WEBAPP_URL, {
           method: 'POST',
           mode: 'no-cors',
@@ -488,13 +513,13 @@ IDKO - STARLITE`;
           body: JSON.stringify(payload)
         });
 
-        // Update tampilan tabel & simpan lokal sebagai cache instan
         if (idx !== -1) {
-          allRecords[idx].status_follow_up = statusBaru;
+          allRecords[idx].status = statusPelangganBaru;
+          allRecords[idx].status_follow_up = statusFuBaru;
           allRecords[idx].keterangan = remarkBaru;
-          allRecords[idx].follow_up_ke = (allRecords[idx].follow_up_ke || 1);
           saveLocalUpdate(activeRecordId, {
-            status_follow_up: statusBaru,
+            status: statusPelangganBaru,
+            status_follow_up: statusFuBaru,
             keterangan: remarkBaru,
             updated_at: new Date().toISOString()
           });
@@ -502,7 +527,7 @@ IDKO - STARLITE`;
 
         renderDetailTable();
         closeFollowUpModal();
-        alert('Laporan berhasil dikirim ke Google Sheets & Google Drive!');
+        alert(`Laporan berhasil dikirim untuk diperbarui di sheet wilayah ${rec.stasiun || '-'}.`);
       } catch (err) {
         console.error(err);
         alert('Gagal mengirim laporan. Periksa koneksi atau URL Apps Script.');
@@ -576,7 +601,12 @@ IDKO - STARLITE`;
         const localUpdates = getLocalUpdates();
         allRecords = (data.records || []).map(r => {
           const upd = localUpdates[r.id_pelanggan];
-          return upd ? { ...r, status_follow_up: upd.status_follow_up, keterangan: upd.keterangan } : r;
+          return upd ? {
+            ...r,
+            status: upd.status || r.status,
+            status_follow_up: upd.status_follow_up || r.status_follow_up,
+            keterangan: upd.keterangan !== undefined ? upd.keterangan : r.keterangan
+          } : r;
         });
 
         populateFilters(allRecords);
