@@ -6,7 +6,7 @@
   },
   "kpi": {
     "total_follow_up": 338,
-    "total_isolir": 337,
+    "total_isolir": 336,
     "ready_to_dismantle": 0,
     "total_tidak_lanjut": 9,
     "update_date": "2026-12-27"
@@ -24,12 +24,12 @@
     },
     {
       "stasiun": "St. Pekalongan Kota",
-      "lanjut": 1,
+      "lanjut": 2,
       "tidak_lanjut": 1,
-      "no_respon": 24,
-      "total_isolir": 30,
+      "no_respon": 23,
+      "total_isolir": 29,
       "dismantle_rtd": 0,
-      "aktif": 0,
+      "aktif": 1,
       "total_follow_up": 30
     },
     {
@@ -1195,12 +1195,12 @@
       "id_pelanggan": "K0004",
       "nama_pelanggan": "Muhamad Takiyudin",
       "kontak": "6287711888851",
-      "status": "Isolir",
+      "status": "Aktif",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit Tim Lapangan",
-      "telat_hari": 1
+      "status_follow_up": "Lanjut",
+      "keterangan": "",
+      "telat_hari": 0
     },
     {
       "stasiun": "St. Pekalongan Kota",
