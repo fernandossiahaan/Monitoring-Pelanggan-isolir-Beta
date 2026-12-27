@@ -2,11 +2,11 @@
   "meta": {
     "title": "Dashboard Monitoring Harian Follow Up Status Isolir — All Stasiun",
     "update_date": "2026-12-27",
-    "total_records": 339
+    "total_records": 338
   },
   "kpi": {
-    "total_follow_up": 339,
-    "total_isolir": 339,
+    "total_follow_up": 338,
+    "total_isolir": 338,
     "ready_to_dismantle": 0,
     "total_tidak_lanjut": 9,
     "update_date": "2026-12-27"
@@ -14,13 +14,13 @@
   "station_summary": [
     {
       "stasiun": "St. Slawi",
-      "lanjut": 2,
+      "lanjut": 1,
       "tidak_lanjut": 4,
       "no_respon": 53,
-      "total_isolir": 59,
+      "total_isolir": 58,
       "dismantle_rtd": 0,
       "aktif": 0,
-      "total_follow_up": 59
+      "total_follow_up": 58
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -810,19 +810,6 @@
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
-      "telat_hari": 2
-    },
-    {
-      "stasiun": "St. Slawi",
-      "tanggal": "2026-12-26",
-      "id_pelanggan": "J5297",
-      "nama_pelanggan": "Aris Mahmudi",
-      "kontak": "6285728789731",
-      "status": "Isolir",
-      "petugas": "CS IDKO",
-      "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Lanjut",
-      "keterangan": "Waiting Payment",
       "telat_hari": 2
     },
     {
