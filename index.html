@@ -13,21 +13,50 @@
 <body class="text-slate-800 antialiased">
 
   <!-- Header -->
-  <header class="bg-slate-900 text-white shadow-md">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-      <div>
-        <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Dashboard IDKO Monitoring Harian Follow Up Status Pelanggan Isolir — All Stasiun</h1>
-        <p class="text-slate-300 text-sm mt-1">All Stasiun — Sync Otomatis dari Database IDKO<code class="bg-slate-800 px-1.5 py-0.5 rounded text-emerald-300">data.json</code></p>
+  <header class="bg-slate-900 text-white shadow-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      
+      <!-- Baris Utama: Logo Kiri (Starlite) - Judul Tengah - Logo Kanan (IDKO) -->
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        
+        <!-- Logo Starlite (Sudut Kiri) -->
+        <div class="flex-shrink-0">
+          <div class="bg-white rounded-xl px-3.5 py-2 shadow-sm flex items-center justify-center h-14 sm:h-16">
+            <img src="./logo-starlite.png" alt="Logo Starlite" class="h-full w-auto object-contain" />
+          </div>
+        </div>
+
+        <!-- Judul Tengah -->
+        <div class="text-center flex-1 px-2">
+          <h1 class="text-lg sm:text-xl lg:text-2xl font-bold tracking-tight text-white">
+            Dashboard IDKO Monitoring Harian Follow Up Status Pelanggan Isolir
+          </h1>
+          <p class="text-slate-300 text-xs sm:text-sm mt-1">
+            All Stasiun — Sync Otomatis dari Database IDKO
+            <code class="bg-slate-800 px-1.5 py-0.5 rounded text-emerald-300 ml-1">data.json</code>
+          </p>
+        </div>
+
+        <!-- Logo IDKO (Sudut Kanan) -->
+        <div class="flex-shrink-0">
+          <div class="bg-white rounded-xl px-3.5 py-2 shadow-sm flex items-center justify-center h-14 sm:h-16">
+            <img src="./logo-idko.png" alt="Logo IDKO" class="h-full w-auto object-contain" />
+          </div>
+        </div>
+
       </div>
-      <div class="flex items-center gap-3">
+
+      <!-- Baris Kontrol: Badge Update & Tombol Refresh -->
+      <div class="mt-4 pt-3 border-t border-slate-800/80 flex flex-wrap items-center justify-center sm:justify-between gap-3">
         <span id="lastUpdateBadge" class="inline-flex items-center gap-1.5 bg-slate-800 text-slate-200 text-xs font-medium px-3 py-1.5 rounded-full border border-slate-700">
           <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
           Update: Memuat...
         </span>
-        <button onclick="loadData()" class="bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold px-3 py-1.5 rounded-lg transition cursor-pointer">
+        <button onclick="loadData()" class="bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold px-4 py-1.5 rounded-lg transition cursor-pointer shadow-sm">
           Refresh Data
         </button>
       </div>
+
     </div>
   </header>
 
