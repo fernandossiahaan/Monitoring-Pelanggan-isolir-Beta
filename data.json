@@ -2,10 +2,10 @@
   "meta": {
     "title": "Dashboard Monitoring Harian Follow Up Status Isolir — All Stasiun",
     "update_date": "2026-12-27",
-    "total_records": 305
+    "total_records": 302
   },
   "kpi": {
-    "total_follow_up": 305,
+    "total_follow_up": 302,
     "total_isolir": 256,
     "ready_to_dismantle": 45,
     "total_tidak_lanjut": 9,
@@ -16,11 +16,11 @@
       "stasiun": "St. Slawi",
       "lanjut": 0,
       "tidak_lanjut": 4,
-      "no_respon": 43,
+      "no_respon": 42,
       "total_isolir": 40,
       "dismantle_rtd": 20,
-      "aktif": 3,
-      "total_follow_up": 63
+      "aktif": 0,
+      "total_follow_up": 60
     },
     {
       "stasiun": "St. Pekalongan Kota",
@@ -529,19 +529,6 @@
     {
       "stasiun": "St. Slawi",
       "tanggal": "2026-12-22",
-      "id_pelanggan": "TQ666",
-      "nama_pelanggan": "Wahyudi",
-      "kontak": "6287815810613",
-      "status": "Aktif",
-      "petugas": "Ripa",
-      "jatuh_tempo": "2026-12-21",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 6
-    },
-    {
-      "stasiun": "St. Slawi",
-      "tanggal": "2026-12-22",
       "id_pelanggan": "FK276",
       "nama_pelanggan": "Irma Ayu Lestari",
       "kontak": "6285329786270",
@@ -711,19 +698,6 @@
     {
       "stasiun": "St. Slawi",
       "tanggal": "2026-12-26",
-      "id_pelanggan": "TX310",
-      "nama_pelanggan": "Rustinah",
-      "kontak": "6289514465007",
-      "status": "Aktif",
-      "petugas": "CS IDKO",
-      "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
-      "keterangan": "Need Visit",
-      "telat_hari": 2
-    },
-    {
-      "stasiun": "St. Slawi",
-      "tanggal": "2026-12-26",
       "id_pelanggan": "TX267",
       "nama_pelanggan": "Siti Asih",
       "kontak": "6282313861478",
@@ -832,19 +806,6 @@
       "nama_pelanggan": "Wigiarti",
       "kontak": "6285742544441",
       "status": "Isolir",
-      "petugas": "CS IDKO",
-      "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
-      "keterangan": "Need Visit",
-      "telat_hari": 2
-    },
-    {
-      "stasiun": "St. Slawi",
-      "tanggal": "2026-12-26",
-      "id_pelanggan": "T1069",
-      "nama_pelanggan": "Kanti Muji Hastuti",
-      "kontak": "6282225532324",
-      "status": "Aktif",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
