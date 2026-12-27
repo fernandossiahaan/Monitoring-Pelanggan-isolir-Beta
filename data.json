@@ -2,10 +2,10 @@
   "meta": {
     "title": "Dashboard Monitoring Harian Follow Up Status Isolir — All Stasiun",
     "update_date": "2026-12-27",
-    "total_records": 345
+    "total_records": 342
   },
   "kpi": {
-    "total_follow_up": 345,
+    "total_follow_up": 342,
     "total_isolir": 297,
     "ready_to_dismantle": 45,
     "total_tidak_lanjut": 9,
@@ -76,11 +76,11 @@
       "stasiun": "St. Butuh",
       "lanjut": 0,
       "tidak_lanjut": 0,
-      "no_respon": 33,
+      "no_respon": 30,
       "total_isolir": 35,
       "dismantle_rtd": 1,
-      "aktif": 3,
-      "total_follow_up": 39
+      "aktif": 0,
+      "total_follow_up": 36
     }
   ],
   "records": [
@@ -4207,45 +4207,6 @@
     },
     {
       "stasiun": "St. Butuh",
-      "tanggal": "2026-12-11",
-      "id_pelanggan": "I2329",
-      "nama_pelanggan": "Sutarjo Sutar",
-      "kontak": "6285729846474",
-      "status": "Aktif",
-      "petugas": "Putri",
-      "jatuh_tempo": "2026-12-13",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 14
-    },
-    {
-      "stasiun": "St. Butuh",
-      "tanggal": "2026-12-12",
-      "id_pelanggan": "I2323",
-      "nama_pelanggan": "Sujarwo",
-      "kontak": "6285647533861",
-      "status": "Aktif",
-      "petugas": "Putri",
-      "jatuh_tempo": "2026-12-13",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 14
-    },
-    {
-      "stasiun": "St. Butuh",
-      "tanggal": "2026-12-12",
-      "id_pelanggan": "EQ998",
-      "nama_pelanggan": "Atikah",
-      "kontak": "6285624447959",
-      "status": "Aktif",
-      "petugas": "Putri",
-      "jatuh_tempo": "2026-12-15",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 12
-    },
-    {
-      "stasiun": "St. Butuh",
       "tanggal": "2026-12-12",
       "id_pelanggan": "BY296",
       "nama_pelanggan": "Nova Irawan",
@@ -4501,7 +4462,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -4514,7 +4475,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 2
     },
     {
@@ -4527,7 +4488,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 1
     },
     {
@@ -4540,7 +4501,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 1
     },
     {
@@ -4553,7 +4514,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 1
     },
     {
@@ -4566,7 +4527,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "",
+      "keterangan": "Need Visit",
       "telat_hari": 1
     }
   ]
