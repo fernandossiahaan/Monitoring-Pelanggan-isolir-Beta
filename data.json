@@ -2,11 +2,11 @@
   "meta": {
     "title": "Dashboard Monitoring Harian Follow Up Status Isolir — All Stasiun",
     "update_date": "2026-12-27",
-    "total_records": 342
+    "total_records": 339
   },
   "kpi": {
-    "total_follow_up": 342,
-    "total_isolir": 342,
+    "total_follow_up": 339,
+    "total_isolir": 339,
     "ready_to_dismantle": 0,
     "total_tidak_lanjut": 9,
     "update_date": "2026-12-27"
@@ -14,19 +14,19 @@
   "station_summary": [
     {
       "stasiun": "St. Slawi",
-      "lanjut": 0,
+      "lanjut": 2,
       "tidak_lanjut": 4,
-      "no_respon": 42,
-      "total_isolir": 60,
+      "no_respon": 53,
+      "total_isolir": 59,
       "dismantle_rtd": 0,
       "aktif": 0,
-      "total_follow_up": 60
+      "total_follow_up": 59
     },
     {
       "stasiun": "St. Pekalongan Kota",
-      "lanjut": 0,
+      "lanjut": 1,
       "tidak_lanjut": 1,
-      "no_respon": 15,
+      "no_respon": 24,
       "total_isolir": 30,
       "dismantle_rtd": 0,
       "aktif": 0,
@@ -36,21 +36,21 @@
       "stasiun": "St. Pekalongan Kab",
       "lanjut": 0,
       "tidak_lanjut": 0,
-      "no_respon": 10,
-      "total_isolir": 18,
+      "no_respon": 16,
+      "total_isolir": 17,
       "dismantle_rtd": 0,
       "aktif": 0,
-      "total_follow_up": 18
+      "total_follow_up": 17
     },
     {
       "stasiun": "St. Sragi",
       "lanjut": 3,
       "tidak_lanjut": 0,
-      "no_respon": 40,
-      "total_isolir": 79,
+      "no_respon": 64,
+      "total_isolir": 78,
       "dismantle_rtd": 0,
       "aktif": 0,
-      "total_follow_up": 79
+      "total_follow_up": 78
     },
     {
       "stasiun": "St. Balapulang",
@@ -633,19 +633,6 @@
     {
       "stasiun": "St. Slawi",
       "tanggal": "2026-12-25",
-      "id_pelanggan": "TW598",
-      "nama_pelanggan": "PURWANINGSIH",
-      "kontak": "6285664861415",
-      "status": "Isolir",
-      "petugas": "CS IDKO",
-      "jatuh_tempo": "2026-12-24",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 3
-    },
-    {
-      "stasiun": "St. Slawi",
-      "tanggal": "2026-12-25",
       "id_pelanggan": "TW456",
       "nama_pelanggan": "Sela Puspita Sari dewi",
       "kontak": "6283150453534",
@@ -691,7 +678,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -704,7 +691,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -717,7 +704,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -730,8 +717,8 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
-      "keterangan": "Need Visit",
+      "status_follow_up": "Lanjut",
+      "keterangan": "Waiting Payment ( Tanggal 03 jan 2027 )",
       "telat_hari": 2
     },
     {
@@ -743,7 +730,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -756,7 +743,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -769,7 +756,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -782,7 +769,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -795,7 +782,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -808,7 +795,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -821,7 +808,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -834,8 +821,8 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
-      "keterangan": "Need Visit",
+      "status_follow_up": "Lanjut",
+      "keterangan": "Waiting Payment",
       "telat_hari": 2
     },
     {
@@ -847,7 +834,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -860,7 +847,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -1133,7 +1120,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
@@ -1146,7 +1133,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
@@ -1159,7 +1146,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
@@ -1172,7 +1159,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
@@ -1185,7 +1172,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
@@ -1198,7 +1185,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 1
     },
@@ -1211,7 +1198,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 1
     },
@@ -1224,7 +1211,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 1
     },
@@ -1237,7 +1224,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 1
     },
@@ -1250,8 +1237,8 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
-      "keterangan": "Need Visit Tim Lapangan",
+      "status_follow_up": "Lanjut",
+      "keterangan": "Waiting Payment",
       "telat_hari": 1
     },
     {
@@ -1406,7 +1393,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
@@ -1419,7 +1406,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
@@ -1432,7 +1419,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
     },
@@ -1445,7 +1432,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 1
     },
@@ -1458,7 +1445,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 1
     },
@@ -1471,20 +1458,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
-      "keterangan": "Need Visit Tim Lapangan",
-      "telat_hari": 1
-    },
-    {
-      "stasiun": "St. Pekalongan Kab",
-      "tanggal": "2026-12-26",
-      "id_pelanggan": "Q5854",
-      "nama_pelanggan": "Muchlisin",
-      "kontak": "6285778111009",
-      "status": "Isolir",
-      "petugas": "CS IDKO",
-      "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 1
     },
@@ -2095,7 +2069,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -2108,7 +2082,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -2121,7 +2095,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -2134,7 +2108,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -2147,7 +2121,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -2160,7 +2134,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -2173,7 +2147,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
@@ -2186,7 +2160,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2199,7 +2173,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2212,7 +2186,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2225,7 +2199,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2238,7 +2212,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2251,7 +2225,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2264,7 +2238,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2277,7 +2251,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2290,7 +2264,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2303,7 +2277,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2316,20 +2290,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
-      "keterangan": "Need Remind",
-      "telat_hari": 2
-    },
-    {
-      "stasiun": "St. Sragi",
-      "tanggal": "2026-12-27",
-      "id_pelanggan": "R7063",
-      "nama_pelanggan": "Karyati",
-      "kontak": "62882003847830",
-      "status": "Isolir",
-      "petugas": "CS IDKO",
-      "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2342,7 +2303,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2355,7 +2316,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2368,7 +2329,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2381,7 +2342,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2394,7 +2355,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
@@ -2407,7 +2368,7 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Remind",
       "telat_hari": 2
     },
