@@ -6,7 +6,7 @@
   },
   "kpi": {
     "total_follow_up": 338,
-    "total_isolir": 338,
+    "total_isolir": 337,
     "ready_to_dismantle": 0,
     "total_tidak_lanjut": 9,
     "update_date": "2026-12-27"
@@ -14,12 +14,12 @@
   "station_summary": [
     {
       "stasiun": "St. Slawi",
-      "lanjut": 2,
+      "lanjut": 3,
       "tidak_lanjut": 4,
-      "no_respon": 52,
-      "total_isolir": 58,
+      "no_respon": 51,
+      "total_isolir": 57,
       "dismantle_rtd": 0,
-      "aktif": 0,
+      "aktif": 1,
       "total_follow_up": 58
     },
     {
@@ -753,12 +753,12 @@
       "id_pelanggan": "V8932",
       "nama_pelanggan": "Tri Alma Nurochmah",
       "kontak": "62895350354926",
-      "status": "Isolir",
+      "status": "Aktif",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 2
+      "status_follow_up": "Lanjut",
+      "keterangan": "",
+      "telat_hari": 0
     },
     {
       "stasiun": "St. Slawi",
