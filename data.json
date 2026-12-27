@@ -6,7 +6,7 @@
   },
   "kpi": {
     "total_follow_up": 338,
-    "total_isolir": 336,
+    "total_isolir": 335,
     "ready_to_dismantle": 0,
     "total_tidak_lanjut": 9,
     "update_date": "2026-12-27"
@@ -17,9 +17,9 @@
       "lanjut": 3,
       "tidak_lanjut": 4,
       "no_respon": 51,
-      "total_isolir": 57,
+      "total_isolir": 56,
       "dismantle_rtd": 0,
-      "aktif": 1,
+      "aktif": 2,
       "total_follow_up": 58
     },
     {
@@ -831,7 +831,7 @@
       "id_pelanggan": "I4753",
       "nama_pelanggan": "Mohammad Nuh",
       "kontak": "6282324193487",
-      "status": "Isolir",
+      "status": "Aktif",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "No Respon",
