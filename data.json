@@ -6,7 +6,7 @@
   },
   "kpi": {
     "total_follow_up": 338,
-    "total_isolir": 335,
+    "total_isolir": 334,
     "ready_to_dismantle": 0,
     "total_tidak_lanjut": 9,
     "update_date": "2026-12-27"
@@ -44,12 +44,12 @@
     },
     {
       "stasiun": "St. Sragi",
-      "lanjut": 3,
+      "lanjut": 4,
       "tidak_lanjut": 0,
-      "no_respon": 64,
-      "total_isolir": 78,
+      "no_respon": 63,
+      "total_isolir": 77,
       "dismantle_rtd": 0,
-      "aktif": 0,
+      "aktif": 1,
       "total_follow_up": 78
     },
     {
@@ -2079,12 +2079,12 @@
       "id_pelanggan": "P6713",
       "nama_pelanggan": "Rosiah",
       "kontak": "6281320044320",
-      "status": "Isolir",
+      "status": "Aktif",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 2
+      "status_follow_up": "Lanjut",
+      "keterangan": "",
+      "telat_hari": 0
     },
     {
       "stasiun": "St. Sragi",
