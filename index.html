@@ -289,7 +289,7 @@
             Batal
           </button>
           <button type="submit"
-            class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm py-2.5 rounded-lg transition cursor-pointer shadow-sm">
+            class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm py-2.5 rounded-lg transition cursor-pointer shadow-sm disabled:opacity-60 disabled:cursor-not-allowed">
             Kirim laporan
           </button>
         </div>
@@ -299,6 +299,9 @@
   </div>
 
   <script>
+    // Ganti dengan URL Web App hasil Deploy Google Apps Script Anda
+    const GAS_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbz6AuWvi8aca0QP9TUtCVlcM4JkjG3OTiwTB14x9Qz089ASR_rHFucvosjNYzk5CkBi/exec';
+
     let allRecords = [];
     let stationChartInstance = null;
     let pieChartInstance = null;
@@ -364,6 +367,17 @@ IDKO - STARLITE`;
         };
         reader.readAsDataURL(input.files[0]);
       }
+    }
+
+    function fileToBase64(inputId) {
+      return new Promise((resolve) => {
+        const input = document.getElementById(inputId);
+        if (!input || !input.files || !input.files[0]) return resolve('');
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = () => resolve('');
+        reader.readAsDataURL(input.files[0]);
+      });
     }
 
     function resetFotoPreviews() {
@@ -433,28 +447,69 @@ IDKO - STARLITE`;
       activeRecordId = null;
     }
 
-    function submitFollowUp(e) {
+    async function submitFollowUp(e) {
       e.preventDefault();
       if (!activeRecordId) return;
 
+      const btnSubmit = e.target.querySelector('button[type="submit"]');
+      const originalText = btnSubmit.textContent;
+      btnSubmit.disabled = true;
+      btnSubmit.textContent = 'Mengirim...';
+
       const statusBaru = document.getElementById('modalStatusFollowUp').value;
       const remarkBaru = document.getElementById('modalRemark').value.trim();
-
       const idx = allRecords.findIndex(item => String(item.id_pelanggan) === String(activeRecordId));
-      if (idx !== -1) {
-        allRecords[idx].status_follow_up = statusBaru;
-        allRecords[idx].keterangan = remarkBaru;
-        allRecords[idx].follow_up_ke = (allRecords[idx].follow_up_ke || 1);
+      const rec = idx !== -1 ? allRecords[idx] : {};
 
-        saveLocalUpdate(activeRecordId, {
+      try {
+        const [fotoChat, fotoSelfie, fotoRumah] = await Promise.all([
+          fileToBase64('inputFotoChat'),
+          fileToBase64('inputFotoSelfie'),
+          fileToBase64('inputFotoRumah')
+        ]);
+
+        const payload = {
+          id_pelanggan: activeRecordId,
+          nama_pelanggan: rec.nama_pelanggan || '-',
+          stasiun: rec.stasiun || '-',
+          petugas: rec.petugas || '-',
           status_follow_up: statusBaru,
-          keterangan: remarkBaru,
-          updated_at: new Date().toISOString()
-        });
-      }
+          remark: remarkBaru,
+          foto_chat: fotoChat,
+          foto_selfie: fotoSelfie,
+          foto_rumah: fotoRumah
+        };
 
-      renderDetailTable();
-      closeFollowUpModal();
+        // Kirim ke Google Apps Script (mode no-cors menghindari blokir CORS dari GitHub Pages)
+        await fetch(GAS_WEBAPP_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
+
+        // Update tampilan tabel & simpan lokal sebagai cache instan
+        if (idx !== -1) {
+          allRecords[idx].status_follow_up = statusBaru;
+          allRecords[idx].keterangan = remarkBaru;
+          allRecords[idx].follow_up_ke = (allRecords[idx].follow_up_ke || 1);
+          saveLocalUpdate(activeRecordId, {
+            status_follow_up: statusBaru,
+            keterangan: remarkBaru,
+            updated_at: new Date().toISOString()
+          });
+        }
+
+        renderDetailTable();
+        closeFollowUpModal();
+        alert('Laporan berhasil dikirim ke Google Sheets & Google Drive!');
+      } catch (err) {
+        console.error(err);
+        alert('Gagal mengirim laporan. Periksa koneksi atau URL Apps Script.');
+      } finally {
+        btnSubmit.disabled = false;
+        btnSubmit.textContent = originalText;
+      }
     }
 
     async function loadData() {
@@ -464,7 +519,16 @@ IDKO - STARLITE`;
         const data = await res.json();
 
         document.getElementById('lastUpdateBadge').innerHTML =
-          `<span class="w-2 h-2 rounded-full bg-emerald-400"></span> Update: ${data.meta.update_date}`;  const total = data.kpi.total_follow_up \vert{}\vert{} 0; const isolir = data.kpi.total_isolir \vert{}\vert{} 0; const rtd = data.kpi.ready_to_dismantle \vert{}\vert{} 0; const tl = data.kpi.total_tidak_lanjut \vert{}\vert{} 0;  document.getElementById('kpiTotal').textContent = total.toLocaleString('id-ID'); document.getElementById('kpiIsolir').textContent = isolir.toLocaleString('id-ID'); document.getElementById('kpiIsolirPct').textContent = total ? `${((isolir/total)*100).toFixed(1)}% dari total follow up` : '-';
+          `<span class="w-2 h-2 rounded-full bg-emerald-400"></span> Update: ${data.meta.update_date}`;
+
+        const total = data.kpi.total_follow_up || 0;
+        const isolir = data.kpi.total_isolir || 0;
+        const rtd = data.kpi.ready_to_dismantle || 0;
+        const tl = data.kpi.total_tidak_lanjut || 0;
+
+        document.getElementById('kpiTotal').textContent = total.toLocaleString('id-ID');
+        document.getElementById('kpiIsolir').textContent = isolir.toLocaleString('id-ID');
+        document.getElementById('kpiIsolirPct').textContent = total ? `${((isolir/total)*100).toFixed(1)}% dari total follow up` : '-';
         document.getElementById('kpiRtd').textContent = rtd.toLocaleString('id-ID');
         document.getElementById('kpiRtdPct').textContent = total ? `${((rtd/total)*100).toFixed(1)}% dari total follow up` : '-';
         document.getElementById('kpiTidakLanjut').textContent = tl.toLocaleString('id-ID');
@@ -509,7 +573,6 @@ IDKO - STARLITE`;
 
         renderCharts(data.station_summary);
 
-        // Gabungkan data.json dengan perubahan lokal dari browser
         const localUpdates = getLocalUpdates();
         allRecords = (data.records || []).map(r => {
           const upd = localUpdates[r.id_pelanggan];
@@ -575,13 +638,32 @@ IDKO - STARLITE`;
         const el = document.getElementById(id);
         el.innerHTML = `<option value="">${label}</option>`;
         [...new Set(values.filter(Boolean))].sort().forEach(v => {
-          el.innerHTML += `<option value="${v}">${v}</option>`; }); }; setOptions('filterStasiun', records.map(r => r.stasiun), 'Semua Stasiun'); setOptions('filterStatus', records.map(r => r.status), 'Semua Status'); setOptions('filterFollowUp', records.map(r => r.status_follow_up), 'Semua Follow Up'); }  function renderDetailTable() { const q = document.getElementById('searchInput').value.toLowerCase(); const fSt = document.getElementById('filterStasiun').value; const fStatus = document.getElementById('filterStatus').value; const fFu = document.getElementById('filterFollowUp').value;  const filtered = allRecords.filter(r => { if (fSt && r.stasiun !== fSt) return false; if (fStatus && r.status !== fStatus) return false; if (fFu && r.status_follow_up !== fFu) return false; if (q) { const hay = `${r.id_pelanggan} ${r.nama_pelanggan}${r.petugas} ${r.keterangan}${r.kontak}`.toLowerCase();
+          el.innerHTML += `<option value="${v}">${v}</option>`;
+        });
+      };
+      setOptions('filterStasiun', records.map(r => r.stasiun), 'Semua Stasiun');
+      setOptions('filterStatus', records.map(r => r.status), 'Semua Status');
+      setOptions('filterFollowUp', records.map(r => r.status_follow_up), 'Semua Follow Up');
+    }
+
+    function renderDetailTable() {
+      const q = document.getElementById('searchInput').value.toLowerCase();
+      const fSt = document.getElementById('filterStasiun').value;
+      const fStatus = document.getElementById('filterStatus').value;
+      const fFu = document.getElementById('filterFollowUp').value;
+
+      const filtered = allRecords.filter(r => {
+        if (fSt && r.stasiun !== fSt) return false;
+        if (fStatus && r.status !== fStatus) return false;
+        if (fFu && r.status_follow_up !== fFu) return false;
+        if (q) {
+          const hay = `${r.id_pelanggan} ${r.nama_pelanggan} ${r.petugas} ${r.keterangan} ${r.kontak}`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
       });
 
-      document.getElementById('recordCountLabel').textContent = `Menampilkan ${filtered.length} dari${allRecords.length} data`;
+      document.getElementById('recordCountLabel').textContent = `Menampilkan ${filtered.length} dari ${allRecords.length} data`;
       const tbody = document.getElementById('detailTableBody');
       tbody.innerHTML = filtered.map(r => {
         const isIsolir = (r.status || '').toLowerCase() === 'isolir';
@@ -589,4 +671,59 @@ IDKO - STARLITE`;
         return `
           <tr class="hover:bg-slate-50">
             <td class="px-4 py-2 whitespace-nowrap font-medium text-slate-700">${r.stasiun}</td>
-            <td class="px-4 py-2 whitespace-nowrap font
+            <td class="px-4 py-2 whitespace-nowrap font-mono text-xs text-slate-600">${r.id_pelanggan}</td>
+            <td class="px-4 py-2 whitespace-nowrap text-slate-800">${r.nama_pelanggan}</td>
+            <td class="px-4 py-2 whitespace-nowrap text-slate-600">
+              ${r.kontak ? `
+                <div class="flex items-center gap-2">
+                  <span>${r.kontak}</span>
+                  ${isIsolir ? `
+                    <a href="${buatLinkWAReminder(r)}" target="_blank" rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold px-2.5 py-1 rounded-md transition shadow-sm">
+                      Remind WA
+                    </a>
+                  ` : `
+                    <a href="${buatLinkWAReminder(r)}" target="_blank" rel="noopener noreferrer"
+                      class="text-indigo-600 hover:underline text-xs font-medium">
+                      Chat WA
+                    </a>
+                  `}
+                </div>
+              ` : '-'}
+            </td>
+            <td class="px-4 py-2 whitespace-nowrap">
+              <span class="px-2 py-0.5 rounded-full text-xs font-medium ${badgeClass(r.status)}">${r.status || '-'}</span>
+            </td>
+            <td class="px-4 py-2 whitespace-nowrap">
+              <span class="px-2 py-0.5 rounded-full text-xs font-medium ${badgeClass(r.status_follow_up)}">${r.status_follow_up || '-'}</span>
+            </td>
+            <td class="px-4 py-2 whitespace-nowrap text-slate-600">${r.petugas || '-'}</td>
+            <td class="px-4 py-2 whitespace-nowrap text-slate-500 text-xs">${r.jatuh_tempo || '-'}</td>
+            <td class="px-4 py-2 whitespace-nowrap text-right font-medium ${r.telat_hari > 30 ? 'text-rose-600' : 'text-slate-700'}">${r.telat_hari}</td>
+            <td class="px-4 py-2 text-xs min-w-[200px]">
+              <div class="flex flex-col items-start gap-1">
+                <span class="text-slate-600">${r.keterangan || '-'}</span>
+                <button type="button" onclick="openFollowUpModal('${safeId}')"
+                  class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white text-[11px] font-semibold px-2.5 py-1 rounded-md transition cursor-pointer shadow-xs">
+                  Isi Laporan
+                </button>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    ['searchInput', 'filterStasiun', 'filterStatus', 'filterFollowUp'].forEach(id => {
+      document.getElementById(id).addEventListener('input', renderDetailTable);
+      document.getElementById(id).addEventListener('change', renderDetailTable);
+    });
+
+    document.getElementById('followUpModal').addEventListener('click', (e) => {
+      if (e.target.id === 'followUpModal') closeFollowUpModal();
+    });
+
+    loadData();
+  </script>
+</body>
+</html>
