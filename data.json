@@ -835,8 +835,8 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
       "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 2
+      "keterangan": "",
+      "telat_hari": 0
     },
     {
       "stasiun": "St. Pekalongan Kota",
