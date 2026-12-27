@@ -14,9 +14,9 @@
   "station_summary": [
     {
       "stasiun": "St. Slawi",
-      "lanjut": 1,
+      "lanjut": 2,
       "tidak_lanjut": 4,
-      "no_respon": 53,
+      "no_respon": 52,
       "total_isolir": 58,
       "dismantle_rtd": 0,
       "aktif": 0,
@@ -691,8 +691,8 @@
       "status": "Isolir",
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-25",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
+      "status_follow_up": "Lanjut",
+      "keterangan": "Waiting Payment ( Tanggal 28 Des 2026 )",
       "telat_hari": 2
     },
     {
