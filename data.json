@@ -2,11 +2,11 @@
   "meta": {
     "title": "Dashboard Monitoring Harian Follow Up Status Isolir — All Stasiun",
     "update_date": "2026-12-29",
-    "total_records": 391
+    "total_records": 388
   },
   "kpi": {
-    "total_follow_up": 391,
-    "total_isolir": 348,
+    "total_follow_up": 388,
+    "total_isolir": 345,
     "ready_to_dismantle": 43,
     "total_tidak_lanjut": 9,
     "update_date": "2026-12-29"
@@ -14,9 +14,9 @@
   "station_summary": [
     {
       "stasiun": "St. Slawi",
-      "lanjut": 3,
+      "lanjut": 4,
       "tidak_lanjut": 4,
-      "no_respon": 96,
+      "no_respon": 95,
       "total_isolir": 78,
       "dismantle_rtd": 25,
       "aktif": 0,
@@ -46,11 +46,11 @@
       "stasiun": "St. Sragi",
       "lanjut": 2,
       "tidak_lanjut": 0,
-      "no_respon": 68,
-      "total_isolir": 71,
+      "no_respon": 65,
+      "total_isolir": 68,
       "dismantle_rtd": 5,
       "aktif": 0,
-      "total_follow_up": 76
+      "total_follow_up": 73
     },
     {
       "stasiun": "St. Balapulang",
@@ -952,7 +952,7 @@
       "petugas": "Ripa",
       "jatuh_tempo": "2026-12-26",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "No telp nya ga ada WA nya",
       "telat_hari": 0
     },
     {
@@ -1004,7 +1004,7 @@
       "petugas": "Ripa",
       "jatuh_tempo": "2026-12-27",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "No telp nya ga ada WA nya",
       "telat_hari": 0
     },
     {
@@ -1095,7 +1095,7 @@
       "petugas": "Ripa",
       "jatuh_tempo": "2026-12-27",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "No nya ga ada WA nya",
       "telat_hari": 0
     },
     {
@@ -1355,7 +1355,7 @@
       "petugas": "Ripa",
       "jatuh_tempo": "2026-12-28",
       "status_follow_up": "No Respon",
-      "keterangan": "",
+      "keterangan": "No nya tidak ada WA",
       "telat_hari": 0
     },
     {
@@ -1393,7 +1393,7 @@
       "status": "Isolir",
       "petugas": "Ripa",
       "jatuh_tempo": "2026-12-28",
-      "status_follow_up": "No Respon",
+      "status_follow_up": "Lanjut",
       "keterangan": "",
       "telat_hari": 0
     },
@@ -2648,19 +2648,6 @@
     {
       "stasiun": "St. Sragi",
       "tanggal": "2026-12-28",
-      "id_pelanggan": "P6691",
-      "nama_pelanggan": "Reni Tichasari",
-      "kontak": "6285600793767",
-      "status": "Isolir",
-      "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-27",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 0
-    },
-    {
-      "stasiun": "St. Sragi",
-      "tanggal": "2026-12-28",
       "id_pelanggan": "O0970",
       "nama_pelanggan": "Ridwan",
       "kontak": "6287856113062",
@@ -2729,19 +2716,6 @@
       "id_pelanggan": "C7632",
       "nama_pelanggan": "Suntoro",
       "kontak": "6285742050144",
-      "status": "Isolir",
-      "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-27",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 0
-    },
-    {
-      "stasiun": "St. Sragi",
-      "tanggal": "2026-12-28",
-      "id_pelanggan": "C3727",
-      "nama_pelanggan": "Kartiyah",
-      "kontak": "6285643087068",
       "status": "Isolir",
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-27",
@@ -2980,7 +2954,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-28",
       "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
+      "keterangan": "Need Visit, No WA tidak terdaftar",
       "telat_hari": 0
     },
     {
@@ -3002,19 +2976,6 @@
       "id_pelanggan": "C3910",
       "nama_pelanggan": "Wijayanti",
       "kontak": "6285643907655",
-      "status": "Isolir",
-      "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-28",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 0
-    },
-    {
-      "stasiun": "St. Sragi",
-      "tanggal": "2026-12-29",
-      "id_pelanggan": "C1121",
-      "nama_pelanggan": "Nurul Khairiyah",
-      "kontak": "6285842255692",
       "status": "Isolir",
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-28",
