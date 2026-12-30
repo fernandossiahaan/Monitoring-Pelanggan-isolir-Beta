@@ -2,12 +2,12 @@
   "meta": {
     "title": "Dashboard Monitoring Harian Follow Up Status Isolir — All Stasiun",
     "update_date": "2026-12-30",
-    "total_records": 358
+    "total_records": 349
   },
   "kpi": {
-    "total_follow_up": 358,
-    "total_isolir": 267,
-    "ready_to_dismantle": 78,
+    "total_follow_up": 349,
+    "total_isolir": 259,
+    "ready_to_dismantle": 77,
     "total_tidak_lanjut": 9,
     "update_date": "2026-12-30"
   },
@@ -46,21 +46,21 @@
       "stasiun": "St. Sragi",
       "lanjut": 2,
       "tidak_lanjut": 0,
-      "no_respon": 57,
-      "total_isolir": 50,
+      "no_respon": 49,
+      "total_isolir": 42,
       "dismantle_rtd": 9,
       "aktif": 0,
-      "total_follow_up": 59
+      "total_follow_up": 51
     },
     {
       "stasiun": "St. Balapulang",
-      "lanjut": 6,
+      "lanjut": 5,
       "tidak_lanjut": 3,
       "no_respon": 40,
       "total_isolir": 50,
-      "dismantle_rtd": 24,
+      "dismantle_rtd": 23,
       "aktif": 0,
-      "total_follow_up": 74
+      "total_follow_up": 73
     },
     {
       "stasiun": "St. Margasari",
@@ -1743,9 +1743,9 @@
       "kontak": "6282220137308",
       "status": "Isolir",
       "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-28",
+      "jatuh_tempo": "2026-12-29",
       "status_follow_up": "No Respon",
-      "keterangan": "Need Visit Tim Lapangan",
+      "keterangan": "Need Visit Tim Lapangan, No WA tidak terdaftar",
       "telat_hari": 0
     },
     {
@@ -1756,7 +1756,7 @@
       "kontak": "6282313127474",
       "status": "Isolir",
       "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-28",
+      "jatuh_tempo": "2026-12-29",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 0
@@ -1964,7 +1964,7 @@
       "kontak": "628989386355",
       "status": "Isolir",
       "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-28",
+      "jatuh_tempo": "2026-12-29",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 0
@@ -1977,7 +1977,7 @@
       "kontak": "6287738147184",
       "status": "Isolir",
       "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-28",
+      "jatuh_tempo": "2026-12-29",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 0
@@ -1990,7 +1990,7 @@
       "kontak": "6285866235494",
       "status": "Isolir",
       "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-28",
+      "jatuh_tempo": "2026-12-29",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 0
@@ -2003,7 +2003,7 @@
       "kontak": "6282129948628",
       "status": "Isolir",
       "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-28",
+      "jatuh_tempo": "2026-12-29",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 0
@@ -2016,7 +2016,7 @@
       "kontak": "6285786299490",
       "status": "Isolir",
       "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-28",
+      "jatuh_tempo": "2026-12-29",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 0
@@ -2029,7 +2029,7 @@
       "kontak": "6285865856641",
       "status": "Isolir",
       "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-28",
+      "jatuh_tempo": "2026-12-29",
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 0
@@ -2609,19 +2609,6 @@
     {
       "stasiun": "St. Sragi",
       "tanggal": "2026-12-29",
-      "id_pelanggan": "RB609",
-      "nama_pelanggan": "Arief",
-      "kontak": "6285820000028",
-      "status": "Isolir",
-      "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-28",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 2
-    },
-    {
-      "stasiun": "St. Sragi",
-      "tanggal": "2026-12-29",
       "id_pelanggan": "PR786",
       "nama_pelanggan": "SETIO PRABOWO",
       "kontak": "6285175321557",
@@ -2661,35 +2648,9 @@
     {
       "stasiun": "St. Sragi",
       "tanggal": "2026-12-29",
-      "id_pelanggan": "EI879",
-      "nama_pelanggan": "Sri Wahyuni",
-      "kontak": "6281513749853",
-      "status": "Isolir",
-      "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-28",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 2
-    },
-    {
-      "stasiun": "St. Sragi",
-      "tanggal": "2026-12-29",
       "id_pelanggan": "V4234",
       "nama_pelanggan": "Hari Muhammad Soleh",
       "kontak": "6281463806934",
-      "status": "Isolir",
-      "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-28",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 2
-    },
-    {
-      "stasiun": "St. Sragi",
-      "tanggal": "2026-12-29",
-      "id_pelanggan": "C7948",
-      "nama_pelanggan": "Tarmonah",
-      "kontak": "6285385413287",
       "status": "Isolir",
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-28",
@@ -2720,33 +2681,7 @@
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-29",
       "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 0
-    },
-    {
-      "stasiun": "St. Sragi",
-      "tanggal": "2026-12-30",
-      "id_pelanggan": "O9427",
-      "nama_pelanggan": "Rina Susilawati",
-      "kontak": "6282331581195",
-      "status": "Isolir",
-      "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-29",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 0
-    },
-    {
-      "stasiun": "St. Sragi",
-      "tanggal": "2026-12-30",
-      "id_pelanggan": "O6850",
-      "nama_pelanggan": "Muslikhah",
-      "kontak": "6285642204387",
-      "status": "Isolir",
-      "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-29",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
+      "keterangan": "Need Visit, No WA tidak terdaftar",
       "telat_hari": 0
     },
     {
@@ -2755,45 +2690,6 @@
       "id_pelanggan": "I9850",
       "nama_pelanggan": "Sriya Tun",
       "kontak": "6285871668965",
-      "status": "Isolir",
-      "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-29",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 0
-    },
-    {
-      "stasiun": "St. Sragi",
-      "tanggal": "2026-12-30",
-      "id_pelanggan": "H2042",
-      "nama_pelanggan": "Moh Irkham",
-      "kontak": "6285867370290",
-      "status": "Isolir",
-      "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-29",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 0
-    },
-    {
-      "stasiun": "St. Sragi",
-      "tanggal": "2026-12-30",
-      "id_pelanggan": "C5249",
-      "nama_pelanggan": "Caslan",
-      "kontak": "6283187433467",
-      "status": "Isolir",
-      "petugas": "Anisa",
-      "jatuh_tempo": "2026-12-29",
-      "status_follow_up": "No Respon",
-      "keterangan": "Need Visit",
-      "telat_hari": 0
-    },
-    {
-      "stasiun": "St. Sragi",
-      "tanggal": "2026-12-30",
-      "id_pelanggan": "C1655",
-      "nama_pelanggan": "Syahid Ainul Yakin",
-      "kontak": "6285772266738",
       "status": "Isolir",
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-29",
@@ -2878,19 +2774,6 @@
       "status_follow_up": "Lanjut",
       "keterangan": "menunggu payment",
       "telat_hari": 27
-    },
-    {
-      "stasiun": "St. Balapulang",
-      "tanggal": "2026-12-09",
-      "id_pelanggan": "OP167",
-      "nama_pelanggan": "Khasanah",
-      "kontak": "6288215459645",
-      "status": "Dismantle",
-      "petugas": "Ripa",
-      "jatuh_tempo": "2026-12-04",
-      "status_follow_up": "Lanjut",
-      "keterangan": "Payment Bulan Depan",
-      "telat_hari": 26
     },
     {
       "stasiun": "St. Balapulang",
@@ -3461,7 +3344,7 @@
       "petugas": "CS IDKO",
       "jatuh_tempo": "2026-12-26",
       "status_follow_up": "Need Follow Up",
-      "keterangan": "Need Visit",
+      "keterangan": "Need Visit, No hp nyaga ada WA nya",
       "telat_hari": 4
     },
     {
