@@ -2,11 +2,11 @@
   "meta": {
     "title": "Dashboard Monitoring Harian Follow Up Status Isolir — All Stasiun",
     "update_date": "2026-12-30",
-    "total_records": 356
+    "total_records": 358
   },
   "kpi": {
-    "total_follow_up": 356,
-    "total_isolir": 297,
+    "total_follow_up": 358,
+    "total_isolir": 299,
     "ready_to_dismantle": 59,
     "total_tidak_lanjut": 9,
     "update_date": "2026-12-30"
@@ -26,11 +26,11 @@
       "stasiun": "St. Pekalongan Kota",
       "lanjut": 1,
       "tidak_lanjut": 1,
-      "no_respon": 18,
-      "total_isolir": 25,
+      "no_respon": 20,
+      "total_isolir": 27,
       "dismantle_rtd": 0,
       "aktif": 0,
-      "total_follow_up": 25
+      "total_follow_up": 27
     },
     {
       "stasiun": "St. Pekalongan Kab",
@@ -1734,6 +1734,32 @@
       "status_follow_up": "No Respon",
       "keterangan": "Need Visit Tim Lapangan",
       "telat_hari": 2
+    },
+    {
+      "stasiun": "St. Pekalongan Kota",
+      "tanggal": "2026-12-30",
+      "id_pelanggan": "FW659",
+      "nama_pelanggan": "Muhamad Awaludin",
+      "kontak": "6282220137308",
+      "status": "Isolir",
+      "petugas": "Anisa",
+      "jatuh_tempo": "2026-12-28",
+      "status_follow_up": "No Respon",
+      "keterangan": "Need Visit Tim Lapangan",
+      "telat_hari": 0
+    },
+    {
+      "stasiun": "St. Pekalongan Kota",
+      "tanggal": "2026-12-30",
+      "id_pelanggan": "G9189",
+      "nama_pelanggan": "Hasan Asadili",
+      "kontak": "6282313127474",
+      "status": "Isolir",
+      "petugas": "Anisa",
+      "jatuh_tempo": "2026-12-28",
+      "status_follow_up": "No Respon",
+      "keterangan": "Need Visit Tim Lapangan",
+      "telat_hari": 0
     },
     {
       "stasiun": "St. Pekalongan Kab",
