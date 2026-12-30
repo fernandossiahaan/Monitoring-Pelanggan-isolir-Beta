@@ -46,7 +46,7 @@
       "stasiun": "St. Sragi",
       "lanjut": 2,
       "tidak_lanjut": 0,
-      "no_respon": 60,
+      "no_respon": 61,
       "total_isolir": 63,
       "dismantle_rtd": 5,
       "aktif": 0,
@@ -2290,7 +2290,7 @@
       "status": "Isolir",
       "petugas": "Anisa",
       "jatuh_tempo": "2026-12-26",
-      "status_follow_up": "Need Follow Up",
+      "status_follow_up": "No Respon",
       "keterangan": "Need Visit",
       "telat_hari": 2
     },
